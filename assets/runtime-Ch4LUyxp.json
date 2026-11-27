@@ -1,0 +1,150 @@
+{
+ "luauCommit": "12a6ba75883272c79b66b59815efef4c574196f6",
+ "chunks": [
+  {
+   "name": "=runtime/Core",
+   "offset": 0,
+   "length": 3875
+  },
+  {
+   "name": "=runtime/Scheduler",
+   "offset": 3875,
+   "length": 5775
+  },
+  {
+   "name": "=runtime/Signal",
+   "offset": 9650,
+   "length": 3663
+  },
+  {
+   "name": "=runtime/gen/Enums",
+   "offset": 13313,
+   "length": 102424
+  },
+  {
+   "name": "=runtime/Enum",
+   "offset": 115737,
+   "length": 3028
+  },
+  {
+   "name": "=runtime/Datatypes",
+   "offset": 118765,
+   "length": 17706
+  },
+  {
+   "name": "=runtime/gen/Classes",
+   "offset": 136471,
+   "length": 170854
+  },
+  {
+   "name": "=runtime/Instance",
+   "offset": 307325,
+   "length": 26189
+  },
+  {
+   "name": "=runtime/RunService",
+   "offset": 333514,
+   "length": 2880
+  },
+  {
+   "name": "=runtime/Assemblies",
+   "offset": 336394,
+   "length": 24909
+  },
+  {
+   "name": "=runtime/gui/Layout",
+   "offset": 361303,
+   "length": 19449
+  },
+  {
+   "name": "=runtime/TweenService",
+   "offset": 380752,
+   "length": 9729
+  },
+  {
+   "name": "=runtime/Remotes",
+   "offset": 390481,
+   "length": 6530
+  },
+  {
+   "name": "=runtime/Players",
+   "offset": 397011,
+   "length": 16582
+  },
+  {
+   "name": "=runtime/GameServices",
+   "offset": 413593,
+   "length": 23785
+  },
+  {
+   "name": "=runtime/Sound",
+   "offset": 437378,
+   "length": 7892
+  },
+  {
+   "name": "=runtime/HostEvents",
+   "offset": 445270,
+   "length": 7307
+  },
+  {
+   "name": "=runtime/gen/HostProps",
+   "offset": 452577,
+   "length": 11820
+  },
+  {
+   "name": "=runtime/Physics",
+   "offset": 464397,
+   "length": 22783
+  },
+  {
+   "name": "=runtime/Seats",
+   "offset": 487180,
+   "length": 5858
+  },
+  {
+   "name": "=runtime/Controls",
+   "offset": 493038,
+   "length": 29430
+  },
+  {
+   "name": "=runtime/Interact",
+   "offset": 522468,
+   "length": 12650
+  },
+  {
+   "name": "=runtime/Effects",
+   "offset": 535118,
+   "length": 2915
+  },
+  {
+   "name": "=runtime/anim/Tracks",
+   "offset": 538033,
+   "length": 7164
+  },
+  {
+   "name": "=runtime/Animate",
+   "offset": 545197,
+   "length": 10208
+  },
+  {
+   "name": "=runtime/Services",
+   "offset": 555405,
+   "length": 8162
+  },
+  {
+   "name": "=runtime/Diff",
+   "offset": 563567,
+   "length": 21840
+  },
+  {
+   "name": "=runtime/Require",
+   "offset": 585407,
+   "length": 2658
+  },
+  {
+   "name": "=runtime/Boot",
+   "offset": 588065,
+   "length": 33123
+  }
+ ]
+}
