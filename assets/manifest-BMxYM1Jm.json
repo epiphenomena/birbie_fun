@@ -11,8 +11,8 @@
  ],
  "bin": {
   "file": "game.bin",
-  "bytes": 7792621,
-  "sha256": "c60dea8ae461dde19c978842cafdf8756e92ab1a503a2f4b8bc3ce19782ce79a"
+  "bytes": 7794703,
+  "sha256": "e00be4aa7bad98c24c462454c3fa4842f8d677d63886f21548db00887b98a3c8"
  },
  "chunks": [
   {
@@ -67,3254 +67,3261 @@
   {
    "name": "ReplicatedStorage.BirdObby.BirbieData",
    "offset": 55929,
-   "length": 25065,
+   "length": 25073,
    "className": "ModuleScript",
    "source": "src/shared/BirbieData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.BirbieModels",
-   "offset": 80994,
+   "offset": 81002,
    "length": 96716,
    "className": "ModuleScript",
    "source": "src/shared/BirbieModels.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.BirbieWeek",
-   "offset": 177710,
+   "offset": 177718,
    "length": 769,
    "className": "ModuleScript",
    "source": "src/shared/BirbieWeek.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.BirdBookData",
-   "offset": 178479,
+   "offset": 178487,
    "length": 10849,
    "className": "ModuleScript",
    "source": "src/shared/BirdBookData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.Catalog",
-   "offset": 189328,
+   "offset": 189336,
    "length": 22430,
    "className": "ModuleScript",
    "source": "src/shared/Catalog.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.CoasterPhysics",
-   "offset": 211758,
+   "offset": 211766,
    "length": 1146,
    "className": "ModuleScript",
    "source": "src/shared/CoasterPhysics.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.ColosseumLayout",
-   "offset": 212904,
+   "offset": 212912,
    "length": 1556,
    "className": "ModuleScript",
    "source": "src/shared/ColosseumLayout.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.CompanionVariantList",
-   "offset": 214460,
+   "offset": 214468,
    "length": 21340,
    "className": "ModuleScript",
    "source": "src/shared/CompanionVariantList.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.Config",
-   "offset": 235800,
+   "offset": 235808,
    "length": 1036,
    "className": "ModuleScript",
    "source": "src/shared/Config.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.DartBoard",
-   "offset": 236836,
+   "offset": 236844,
    "length": 3281,
    "className": "ModuleScript",
    "source": "src/shared/DartBoard.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.DefenseCards",
-   "offset": 240117,
+   "offset": 240125,
    "length": 5833,
    "className": "ModuleScript",
    "source": "src/shared/DefenseCards.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.DragonData",
-   "offset": 245950,
+   "offset": 245958,
    "length": 28016,
    "className": "ModuleScript",
    "source": "src/shared/DragonData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.EmblemArt",
-   "offset": 273966,
+   "offset": 273974,
    "length": 7450,
    "className": "ModuleScript",
    "source": "src/shared/EmblemArt.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.FireworksData",
-   "offset": 281416,
+   "offset": 281424,
    "length": 3436,
    "className": "ModuleScript",
    "source": "src/shared/FireworksData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.GoldenEggData",
-   "offset": 284852,
+   "offset": 284860,
    "length": 527,
    "className": "ModuleScript",
    "source": "src/shared/GoldenEggData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.LagCount",
-   "offset": 285379,
+   "offset": 285387,
    "length": 2892,
    "className": "ModuleScript",
    "source": "src/shared/LagCount.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.MovieNightCartoons",
-   "offset": 288271,
+   "offset": 288279,
    "length": 14127,
    "className": "ModuleScript",
    "source": "src/shared/MovieNightCartoons.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.MovieStationData",
-   "offset": 302398,
+   "offset": 302406,
    "length": 1620,
    "className": "ModuleScript",
    "source": "src/shared/MovieStationData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.Palette",
-   "offset": 304018,
+   "offset": 304026,
    "length": 2027,
    "className": "ModuleScript",
    "source": "src/shared/Palette.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.ParkRideMath",
-   "offset": 306045,
+   "offset": 306053,
    "length": 6033,
    "className": "ModuleScript",
    "source": "src/shared/ParkRideMath.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.PhotoStickers",
-   "offset": 312078,
+   "offset": 312086,
    "length": 4999,
    "className": "ModuleScript",
    "source": "src/shared/PhotoStickers.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.PosterArt",
-   "offset": 317077,
+   "offset": 317085,
    "length": 13007,
    "className": "ModuleScript",
    "source": "src/shared/PosterArt.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.Remotes",
-   "offset": 330084,
+   "offset": 330092,
    "length": 3321,
    "className": "ModuleScript",
    "source": "src/shared/Remotes.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.Rooms",
-   "offset": 333405,
+   "offset": 333413,
    "length": 1346,
    "className": "ModuleScript",
    "source": "src/shared/Rooms.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.RunTraining",
-   "offset": 334751,
+   "offset": 334759,
    "length": 1351,
    "className": "ModuleScript",
    "source": "src/shared/RunTraining.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.SidekickSuitData",
-   "offset": 336102,
+   "offset": 336110,
    "length": 10517,
    "className": "ModuleScript",
    "source": "src/shared/SidekickSuitData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.SledRunPath",
-   "offset": 346619,
+   "offset": 346627,
    "length": 1966,
    "className": "ModuleScript",
    "source": "src/shared/SledRunPath.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.SpeedWorldData",
-   "offset": 348585,
+   "offset": 348593,
    "length": 15999,
    "className": "ModuleScript",
    "source": "src/shared/SpeedWorldData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.TitleStyles",
-   "offset": 364584,
+   "offset": 364592,
    "length": 1275,
    "className": "ModuleScript",
    "source": "src/shared/TitleStyles.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.TitlesData",
-   "offset": 365859,
+   "offset": 365867,
    "length": 3121,
    "className": "ModuleScript",
    "source": "src/shared/TitlesData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.VikingBoat",
-   "offset": 368980,
+   "offset": 368988,
    "length": 9419,
    "className": "ModuleScript",
    "source": "src/shared/VikingBoat.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.VillainJailData",
-   "offset": 378399,
+   "offset": 378407,
    "length": 14170,
    "className": "ModuleScript",
    "source": "src/shared/VillainJailData.luau"
   },
   {
    "name": "ReplicatedStorage.BirdObby.WalkiePhrases",
-   "offset": 392569,
+   "offset": 392577,
    "length": 374,
    "className": "ModuleScript",
    "source": "src/shared/WalkiePhrases.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Adventures",
-   "offset": 392943,
+   "offset": 392951,
    "length": 4865,
    "className": "ModuleScript",
    "source": "src/server/Adventures.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeCabinets",
-   "offset": 397808,
+   "offset": 397816,
    "length": 14237,
    "className": "ModuleScript",
    "source": "src/server/ArcadeCabinets.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeDanceMat",
-   "offset": 412045,
+   "offset": 412053,
    "length": 18184,
    "className": "ModuleScript",
    "source": "src/server/ArcadeDanceMat.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeFloor",
-   "offset": 430229,
+   "offset": 430237,
    "length": 26309,
    "className": "ModuleScript",
    "source": "src/server/ArcadeFloor.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeGames",
-   "offset": 456538,
+   "offset": 456546,
    "length": 21600,
    "className": "ModuleScript",
    "source": "src/server/ArcadeGames.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeHall",
-   "offset": 478138,
+   "offset": 478146,
    "length": 14155,
    "className": "ModuleScript",
    "source": "src/server/ArcadeHall.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeHotShot",
-   "offset": 492293,
+   "offset": 492301,
    "length": 18945,
    "className": "ModuleScript",
    "source": "src/server/ArcadeHotShot.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ArcadeScreens",
-   "offset": 511238,
+   "offset": 511246,
    "length": 18919,
    "className": "ModuleScript",
    "source": "src/server/ArcadeScreens.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyCare",
-   "offset": 530157,
+   "offset": 530165,
    "length": 71880,
    "className": "ModuleScript",
    "source": "src/server/BabyCare.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyCrown",
-   "offset": 602037,
+   "offset": 602045,
    "length": 3294,
    "className": "ModuleScript",
    "source": "src/server/BabyCrown.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyDaycare",
-   "offset": 605331,
+   "offset": 605339,
    "length": 5150,
    "className": "ModuleScript",
    "source": "src/server/BabyDaycare.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyFun",
-   "offset": 610481,
-   "length": 42530,
+   "offset": 610489,
+   "length": 42837,
    "className": "ModuleScript",
    "source": "src/server/BabyFun.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyLife",
-   "offset": 653011,
+   "offset": 653326,
    "length": 9940,
    "className": "ModuleScript",
    "source": "src/server/BabyLife.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabyParty",
-   "offset": 662951,
+   "offset": 663266,
    "length": 30752,
    "className": "ModuleScript",
    "source": "src/server/BabyParty.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BabySchool",
-   "offset": 693703,
+   "offset": 694018,
    "length": 58203,
    "className": "ModuleScript",
    "source": "src/server/BabySchool.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Backpack",
-   "offset": 751906,
+   "offset": 752221,
    "length": 2519,
    "className": "ModuleScript",
    "source": "src/server/Backpack.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BackroomsBird",
-   "offset": 754425,
+   "offset": 754740,
    "length": 5821,
    "className": "ModuleScript",
    "source": "src/server/BackroomsBird.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Badges",
-   "offset": 760246,
+   "offset": 760561,
    "length": 2906,
    "className": "ModuleScript",
    "source": "src/server/Badges.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BakerJob",
-   "offset": 763152,
+   "offset": 763467,
    "length": 12367,
    "className": "ModuleScript",
    "source": "src/server/BakerJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattingCage",
-   "offset": 775519,
+   "offset": 775834,
    "length": 19920,
    "className": "ModuleScript",
    "source": "src/server/BattingCage.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Battle",
-   "offset": 795439,
+   "offset": 795754,
    "length": 11620,
    "className": "ModuleScript",
    "source": "src/server/Battle.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyale",
-   "offset": 807059,
+   "offset": 807374,
    "length": 50028,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyale.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyaleBots",
-   "offset": 857087,
+   "offset": 857402,
    "length": 9883,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyaleBots.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyaleDrops",
-   "offset": 866970,
+   "offset": 867285,
    "length": 6135,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyaleDrops.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyaleGadgets",
-   "offset": 873105,
+   "offset": 873420,
    "length": 9798,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyaleGadgets.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyaleLocker",
-   "offset": 882903,
+   "offset": 883218,
    "length": 10883,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyaleLocker.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyaleMap",
-   "offset": 893786,
+   "offset": 894101,
    "length": 22847,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyaleMap.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BattleRoyalePlaces",
-   "offset": 916633,
+   "offset": 916948,
    "length": 14714,
    "className": "ModuleScript",
    "source": "src/server/BattleRoyalePlaces.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BinJob",
-   "offset": 931347,
+   "offset": 931662,
    "length": 7475,
    "className": "ModuleScript",
    "source": "src/server/BinJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BingoTable",
-   "offset": 938822,
+   "offset": 939137,
    "length": 15491,
    "className": "ModuleScript",
    "source": "src/server/BingoTable.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieAnthem",
-   "offset": 954313,
+   "offset": 954628,
    "length": 5619,
    "className": "ModuleScript",
    "source": "src/server/BirbieAnthem.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieBattle",
-   "offset": 959932,
+   "offset": 960247,
    "length": 21216,
    "className": "ModuleScript",
    "source": "src/server/BirbieBattle.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieEgg",
-   "offset": 981148,
+   "offset": 981463,
    "length": 10452,
    "className": "ModuleScript",
    "source": "src/server/BirbieEgg.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieHospital",
-   "offset": 991600,
-   "length": 22260,
+   "offset": 991915,
+   "length": 22347,
    "className": "ModuleScript",
    "source": "src/server/BirbieHospital.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieHunt",
-   "offset": 1013860,
+   "offset": 1014262,
    "length": 15478,
    "className": "ModuleScript",
    "source": "src/server/BirbieHunt.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirbieStatue",
-   "offset": 1029338,
+   "offset": 1029740,
    "length": 8234,
    "className": "ModuleScript",
    "source": "src/server/BirbieStatue.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdCalendar",
-   "offset": 1037572,
+   "offset": 1037974,
    "length": 9646,
    "className": "ModuleScript",
    "source": "src/server/BirdCalendar.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdCharacter",
-   "offset": 1047218,
+   "offset": 1047620,
    "length": 100293,
    "className": "ModuleScript",
    "source": "src/server/BirdCharacter.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdHospital",
-   "offset": 1147511,
+   "offset": 1147913,
    "length": 14911,
    "className": "ModuleScript",
    "source": "src/server/BirdHospital.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdJobs",
-   "offset": 1162422,
+   "offset": 1162824,
    "length": 32018,
    "className": "ModuleScript",
    "source": "src/server/BirdJobs.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdMedia",
-   "offset": 1194440,
+   "offset": 1194842,
    "length": 46820,
    "className": "ModuleScript",
    "source": "src/server/BirdMedia.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdNewsHeli",
-   "offset": 1241260,
+   "offset": 1241662,
    "length": 10862,
    "className": "ModuleScript",
    "source": "src/server/BirdNewsHeli.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdNewsVan",
-   "offset": 1252122,
+   "offset": 1252524,
    "length": 12419,
    "className": "ModuleScript",
    "source": "src/server/BirdNewsVan.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdOlympics",
-   "offset": 1264541,
+   "offset": 1264943,
    "length": 18276,
    "className": "ModuleScript",
    "source": "src/server/BirdOlympics.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BirdZoo",
-   "offset": 1282817,
+   "offset": 1283219,
    "length": 14621,
    "className": "ModuleScript",
    "source": "src/server/BirdZoo.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BonusCourse",
-   "offset": 1297438,
+   "offset": 1297840,
    "length": 46379,
    "className": "ModuleScript",
    "source": "src/server/BonusCourse.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Bootstrap",
-   "offset": 1343817,
-   "length": 45186,
+   "offset": 1344219,
+   "length": 45007,
    "className": "Script",
    "source": "src/server/Bootstrap.server.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Boss",
-   "offset": 1389003,
+   "offset": 1389226,
    "length": 37807,
    "className": "ModuleScript",
    "source": "src/server/Boss.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BowlingAlley",
-   "offset": 1426810,
+   "offset": 1427033,
    "length": 19149,
    "className": "ModuleScript",
    "source": "src/server/BowlingAlley.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BoxFort",
-   "offset": 1445959,
+   "offset": 1446182,
    "length": 26157,
    "className": "ModuleScript",
    "source": "src/server/BoxFort.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BuilderJob",
-   "offset": 1472116,
+   "offset": 1472339,
    "length": 9030,
    "className": "ModuleScript",
    "source": "src/server/BuilderJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Bungee",
-   "offset": 1481146,
+   "offset": 1481369,
    "length": 15083,
    "className": "ModuleScript",
    "source": "src/server/Bungee.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.BusJob",
-   "offset": 1496229,
+   "offset": 1496452,
    "length": 8325,
    "className": "ModuleScript",
    "source": "src/server/BusJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Camping",
-   "offset": 1504554,
+   "offset": 1504777,
    "length": 13122,
    "className": "ModuleScript",
    "source": "src/server/Camping.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CaptureFlag",
-   "offset": 1517676,
+   "offset": 1517899,
    "length": 24726,
    "className": "ModuleScript",
    "source": "src/server/CaptureFlag.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Cave",
-   "offset": 1542402,
+   "offset": 1542625,
    "length": 15709,
    "className": "ModuleScript",
    "source": "src/server/Cave.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ChristmasWeek",
-   "offset": 1558111,
+   "offset": 1558334,
    "length": 13300,
    "className": "ModuleScript",
    "source": "src/server/ChristmasWeek.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ChutesLadders",
-   "offset": 1571411,
+   "offset": 1571634,
    "length": 18444,
    "className": "ModuleScript",
    "source": "src/server/ChutesLadders.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CinemaPosters",
-   "offset": 1589855,
+   "offset": 1590078,
    "length": 8481,
    "className": "ModuleScript",
    "source": "src/server/CinemaPosters.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ClimbingWall",
-   "offset": 1598336,
+   "offset": 1598559,
    "length": 11660,
    "className": "ModuleScript",
    "source": "src/server/ClimbingWall.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Clubhouse",
-   "offset": 1609996,
+   "offset": 1610219,
    "length": 10826,
    "className": "ModuleScript",
    "source": "src/server/Clubhouse.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CoasterIsland",
-   "offset": 1620822,
+   "offset": 1621045,
    "length": 29180,
    "className": "ModuleScript",
    "source": "src/server/CoasterIsland.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CoasterRides",
-   "offset": 1650002,
+   "offset": 1650225,
    "length": 26285,
    "className": "ModuleScript",
    "source": "src/server/CoasterRides.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Colosseum",
-   "offset": 1676287,
+   "offset": 1676510,
    "length": 46493,
    "className": "ModuleScript",
    "source": "src/server/Colosseum.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ComicCards",
-   "offset": 1722780,
+   "offset": 1723003,
    "length": 10514,
    "className": "ModuleScript",
    "source": "src/server/ComicCards.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ComicCon",
-   "offset": 1733294,
+   "offset": 1733517,
    "length": 33824,
    "className": "ModuleScript",
    "source": "src/server/ComicCon.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ComicTheater",
-   "offset": 1767118,
+   "offset": 1767341,
    "length": 116304,
    "className": "ModuleScript",
    "source": "src/server/ComicTheater.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Companion",
-   "offset": 1883422,
+   "offset": 1883645,
    "length": 188522,
    "className": "ModuleScript",
    "source": "src/server/Companion.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionData",
-   "offset": 2071944,
+   "offset": 2072167,
    "length": 34225,
    "className": "ModuleScript",
    "source": "src/server/CompanionData.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionFun",
-   "offset": 2106169,
+   "offset": 2106392,
    "length": 6578,
    "className": "ModuleScript",
    "source": "src/server/CompanionFun.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionHatch",
-   "offset": 2112747,
+   "offset": 2112970,
    "length": 12226,
    "className": "ModuleScript",
    "source": "src/server/CompanionHatch.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionJobs",
-   "offset": 2124973,
+   "offset": 2125196,
    "length": 10504,
    "className": "ModuleScript",
    "source": "src/server/CompanionJobs.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionLife",
-   "offset": 2135477,
+   "offset": 2135700,
    "length": 42402,
    "className": "ModuleScript",
    "source": "src/server/CompanionLife.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionPhotobomb",
-   "offset": 2177879,
+   "offset": 2178102,
    "length": 5246,
    "className": "ModuleScript",
    "source": "src/server/CompanionPhotobomb.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionTricks",
-   "offset": 2183125,
+   "offset": 2183348,
    "length": 32965,
    "className": "ModuleScript",
    "source": "src/server/CompanionTricks.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionTrips",
-   "offset": 2216090,
+   "offset": 2216313,
    "length": 16711,
    "className": "ModuleScript",
    "source": "src/server/CompanionTrips.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionVariants",
-   "offset": 2232801,
+   "offset": 2233024,
    "length": 18455,
    "className": "ModuleScript",
    "source": "src/server/CompanionVariants.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CompanionYoga",
-   "offset": 2251256,
+   "offset": 2251479,
    "length": 5461,
    "className": "ModuleScript",
    "source": "src/server/CompanionYoga.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CourseBuilder",
-   "offset": 2256717,
+   "offset": 2256940,
    "length": 101268,
    "className": "ModuleScript",
    "source": "src/server/CourseBuilder.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Crossword",
-   "offset": 2357985,
+   "offset": 2358208,
    "length": 6514,
    "className": "ModuleScript",
    "source": "src/server/Crossword.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.CustomWear",
-   "offset": 2364499,
+   "offset": 2364722,
    "length": 4504,
    "className": "ModuleScript",
    "source": "src/server/CustomWear.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DailyChallenge",
-   "offset": 2369003,
+   "offset": 2369226,
    "length": 7086,
    "className": "ModuleScript",
    "source": "src/server/DailyChallenge.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DanceRoom",
-   "offset": 2376089,
+   "offset": 2376312,
    "length": 13655,
    "className": "ModuleScript",
    "source": "src/server/DanceRoom.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Defense",
-   "offset": 2389744,
+   "offset": 2389967,
    "length": 92072,
    "className": "ModuleScript",
    "source": "src/server/Defense.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DinoAge2",
-   "offset": 2481816,
+   "offset": 2482039,
    "length": 41590,
    "className": "ModuleScript",
    "source": "src/server/DinoAge2.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DodoIsland",
-   "offset": 2523406,
+   "offset": 2523629,
    "length": 13612,
    "className": "ModuleScript",
    "source": "src/server/DodoIsland.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DogChase",
-   "offset": 2537018,
+   "offset": 2537241,
    "length": 12445,
    "className": "ModuleScript",
    "source": "src/server/DogChase.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DominoPark",
-   "offset": 2549463,
+   "offset": 2549686,
    "length": 17200,
    "className": "ModuleScript",
    "source": "src/server/DominoPark.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.DragonCompanion",
-   "offset": 2566663,
+   "offset": 2566886,
    "length": 14838,
    "className": "ModuleScript",
    "source": "src/server/DragonCompanion.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Economy",
-   "offset": 2581501,
-   "length": 27582,
+   "offset": 2581724,
+   "length": 27647,
    "className": "ModuleScript",
    "source": "src/server/Economy.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.EgyptAge",
-   "offset": 2609083,
+   "offset": 2609371,
    "length": 47269,
    "className": "ModuleScript",
    "source": "src/server/EgyptAge.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Emblem",
-   "offset": 2656352,
+   "offset": 2656640,
    "length": 5384,
    "className": "ModuleScript",
    "source": "src/server/Emblem.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.EmblemFlag",
-   "offset": 2661736,
+   "offset": 2662024,
    "length": 4191,
    "className": "ModuleScript",
    "source": "src/server/EmblemFlag.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.EmoteWheel",
-   "offset": 2665927,
+   "offset": 2666215,
    "length": 5677,
    "className": "ModuleScript",
    "source": "src/server/EmoteWheel.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FarmJob",
-   "offset": 2671604,
+   "offset": 2671892,
    "length": 11642,
    "className": "ModuleScript",
    "source": "src/server/FarmJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FashionShow",
-   "offset": 2683246,
+   "offset": 2683534,
    "length": 12156,
    "className": "ModuleScript",
    "source": "src/server/FashionShow.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FavouriteNests",
-   "offset": 2695402,
+   "offset": 2695690,
    "length": 6613,
    "className": "ModuleScript",
    "source": "src/server/FavouriteNests.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FilmActors",
-   "offset": 2702015,
+   "offset": 2702303,
    "length": 2718,
    "className": "ModuleScript",
    "source": "src/server/FilmActors.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FilmReels",
-   "offset": 2704733,
+   "offset": 2705021,
    "length": 6615,
    "className": "ModuleScript",
    "source": "src/server/FilmReels.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FireJob",
-   "offset": 2711348,
+   "offset": 2711636,
    "length": 9072,
    "className": "ModuleScript",
    "source": "src/server/FireJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Fireworks",
-   "offset": 2720420,
+   "offset": 2720708,
    "length": 2713,
    "className": "ModuleScript",
    "source": "src/server/Fireworks.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.FortuneTeller",
-   "offset": 2723133,
+   "offset": 2723421,
    "length": 6426,
    "className": "ModuleScript",
    "source": "src/server/FortuneTeller.luau"
   },
   {
+   "name": "ServerScriptService.BirdObby.FunnyBillboards",
+   "offset": 2729847,
+   "length": 5940,
+   "className": "ModuleScript",
+   "source": "src/server/FunnyBillboards.luau"
+  },
+  {
    "name": "ServerScriptService.BirdObby.GameBeaten",
-   "offset": 2729559,
+   "offset": 2735787,
    "length": 1863,
    "className": "ModuleScript",
    "source": "src/server/GameBeaten.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GameShow",
-   "offset": 2731422,
+   "offset": 2737650,
    "length": 51131,
    "className": "ModuleScript",
    "source": "src/server/GameShow.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GamesDarts",
-   "offset": 2782553,
+   "offset": 2788781,
    "length": 22075,
    "className": "ModuleScript",
    "source": "src/server/GamesDarts.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GamesMore",
-   "offset": 2804628,
+   "offset": 2810856,
    "length": 20820,
    "className": "ModuleScript",
    "source": "src/server/GamesMore.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GamesRoom",
-   "offset": 2825448,
+   "offset": 2831676,
    "length": 34210,
    "className": "ModuleScript",
    "source": "src/server/GamesRoom.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GamesRoom3D",
-   "offset": 2859658,
+   "offset": 2865886,
    "length": 23508,
    "className": "ModuleScript",
    "source": "src/server/GamesRoom3D.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GiantCheckers",
-   "offset": 2883166,
+   "offset": 2889394,
    "length": 22797,
    "className": "ModuleScript",
    "source": "src/server/GiantCheckers.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GiantChess",
-   "offset": 2905963,
+   "offset": 2912191,
    "length": 24111,
    "className": "ModuleScript",
    "source": "src/server/GiantChess.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GiantJenga",
-   "offset": 2930074,
+   "offset": 2936302,
    "length": 6219,
    "className": "ModuleScript",
    "source": "src/server/GiantJenga.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GiantPterodactyl",
-   "offset": 2936293,
+   "offset": 2942521,
    "length": 13491,
    "className": "ModuleScript",
    "source": "src/server/GiantPterodactyl.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Glitch",
-   "offset": 2949784,
+   "offset": 2956012,
    "length": 8323,
    "className": "ModuleScript",
    "source": "src/server/Glitch.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GlowFortune",
-   "offset": 2958107,
+   "offset": 2964335,
    "length": 8877,
    "className": "ModuleScript",
    "source": "src/server/GlowFortune.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GoKarts",
-   "offset": 2966984,
+   "offset": 2973212,
    "length": 22469,
    "className": "ModuleScript",
    "source": "src/server/GoKarts.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GoldenEgg",
-   "offset": 2989453,
+   "offset": 2995681,
    "length": 13868,
    "className": "ModuleScript",
    "source": "src/server/GoldenEgg.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.GolfCaddy",
-   "offset": 3003321,
+   "offset": 3009549,
    "length": 9376,
    "className": "ModuleScript",
    "source": "src/server/GolfCaddy.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Guide",
-   "offset": 3012697,
+   "offset": 3018925,
    "length": 2420,
    "className": "ModuleScript",
    "source": "src/server/Guide.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.HairJob",
-   "offset": 3015117,
+   "offset": 3021345,
    "length": 9967,
    "className": "ModuleScript",
    "source": "src/server/HairJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Handshake",
-   "offset": 3025084,
+   "offset": 3031312,
    "length": 4411,
    "className": "ModuleScript",
    "source": "src/server/Handshake.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.HeroEmotes",
-   "offset": 3029495,
+   "offset": 3035723,
    "length": 6148,
    "className": "ModuleScript",
    "source": "src/server/HeroEmotes.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.HeroSuit",
-   "offset": 3035643,
+   "offset": 3041871,
    "length": 3292,
    "className": "ModuleScript",
    "source": "src/server/HeroSuit.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.HotSauce",
-   "offset": 3038935,
+   "offset": 3045163,
    "length": 26618,
    "className": "ModuleScript",
    "source": "src/server/HotSauce.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.IceAge",
-   "offset": 3065553,
+   "offset": 3071781,
    "length": 30045,
    "className": "ModuleScript",
    "source": "src/server/IceAge.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.IceAge2",
-   "offset": 3095598,
+   "offset": 3101826,
    "length": 41717,
    "className": "ModuleScript",
    "source": "src/server/IceAge2.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.IceCreamJob",
-   "offset": 3137315,
+   "offset": 3143543,
    "length": 7468,
    "className": "ModuleScript",
    "source": "src/server/IceCreamJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Jailbreak",
-   "offset": 3144783,
+   "offset": 3151011,
    "length": 28890,
    "className": "ModuleScript",
    "source": "src/server/Jailbreak.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.JobTown",
-   "offset": 3173673,
+   "offset": 3179901,
    "length": 19917,
    "className": "ModuleScript",
    "source": "src/server/JobTown.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.KartGarage",
-   "offset": 3193590,
+   "offset": 3199818,
    "length": 30954,
    "className": "ModuleScript",
    "source": "src/server/KartGarage.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.KiteHill",
-   "offset": 3224544,
+   "offset": 3230772,
    "length": 13440,
    "className": "ModuleScript",
    "source": "src/server/KiteHill.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.KnightsAge",
-   "offset": 3237984,
+   "offset": 3244212,
    "length": 31620,
    "className": "ModuleScript",
    "source": "src/server/KnightsAge.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.KnightsAge2",
-   "offset": 3269604,
+   "offset": 3275832,
    "length": 35654,
    "className": "ModuleScript",
    "source": "src/server/KnightsAge2.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.KnightsTraining",
-   "offset": 3305258,
+   "offset": 3311486,
    "length": 17139,
    "className": "ModuleScript",
    "source": "src/server/KnightsTraining.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LagCheck",
-   "offset": 3322397,
+   "offset": 3328625,
    "length": 2274,
    "className": "ModuleScript",
    "source": "src/server/LagCheck.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LaserTag",
-   "offset": 3324671,
+   "offset": 3330899,
    "length": 36224,
    "className": "ModuleScript",
    "source": "src/server/LaserTag.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Leaderboard",
-   "offset": 3360895,
+   "offset": 3367123,
    "length": 7191,
    "className": "ModuleScript",
    "source": "src/server/Leaderboard.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LibraryMaze",
-   "offset": 3368086,
+   "offset": 3374314,
    "length": 58772,
    "className": "ModuleScript",
    "source": "src/server/LibraryMaze.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LifeguardJob",
-   "offset": 3426858,
+   "offset": 3433086,
    "length": 9048,
    "className": "ModuleScript",
    "source": "src/server/LifeguardJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LikesTest",
-   "offset": 3435906,
+   "offset": 3442134,
    "length": 8145,
    "className": "ModuleScript",
    "source": "src/server/LikesTest.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LooksCamera",
-   "offset": 3444051,
+   "offset": 3450279,
    "length": 3600,
    "className": "ModuleScript",
    "source": "src/server/LooksCamera.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LostPets",
-   "offset": 3447651,
+   "offset": 3453879,
    "length": 20526,
    "className": "ModuleScript",
    "source": "src/server/LostPets.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.LuckyClover",
-   "offset": 3468177,
+   "offset": 3474405,
    "length": 3953,
    "className": "ModuleScript",
    "source": "src/server/LuckyClover.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Magnets",
-   "offset": 3472130,
+   "offset": 3478358,
    "length": 7852,
    "className": "ModuleScript",
    "source": "src/server/Magnets.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Mail",
-   "offset": 3479982,
+   "offset": 3486210,
    "length": 10627,
    "className": "ModuleScript",
    "source": "src/server/Mail.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MazeGen",
-   "offset": 3490609,
+   "offset": 3496837,
    "length": 2134,
    "className": "ModuleScript",
    "source": "src/server/MazeGen.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Megaphone",
-   "offset": 3492743,
+   "offset": 3498971,
    "length": 1623,
    "className": "ModuleScript",
    "source": "src/server/Megaphone.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MineCoaster",
-   "offset": 3494366,
+   "offset": 3500594,
    "length": 20298,
    "className": "ModuleScript",
    "source": "src/server/MineCoaster.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MissileDrop",
-   "offset": 3514664,
+   "offset": 3520892,
    "length": 9869,
    "className": "ModuleScript",
    "source": "src/server/MissileDrop.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MoleTunnels",
-   "offset": 3524533,
+   "offset": 3530761,
    "length": 37090,
    "className": "ModuleScript",
    "source": "src/server/MoleTunnels.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Monorail",
-   "offset": 3561623,
+   "offset": 3567851,
    "length": 16120,
    "className": "ModuleScript",
    "source": "src/server/Monorail.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MovieNight",
-   "offset": 3577743,
+   "offset": 3583971,
    "length": 14323,
    "className": "ModuleScript",
    "source": "src/server/MovieNight.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MovieStation",
-   "offset": 3592066,
-   "length": 8575,
+   "offset": 3598294,
+   "length": 8840,
    "className": "ModuleScript",
    "source": "src/server/MovieStation.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Museum",
-   "offset": 3600641,
+   "offset": 3607134,
    "length": 17602,
    "className": "ModuleScript",
    "source": "src/server/Museum.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MuseumBirds",
-   "offset": 3618243,
+   "offset": 3624736,
    "length": 42165,
    "className": "ModuleScript",
    "source": "src/server/MuseumBirds.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MuseumExtras",
-   "offset": 3660408,
+   "offset": 3666901,
    "length": 29823,
    "className": "ModuleScript",
    "source": "src/server/MuseumExtras.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.MusicalChairs",
-   "offset": 3690231,
+   "offset": 3696724,
    "length": 10218,
    "className": "ModuleScript",
    "source": "src/server/MusicalChairs.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Nearby",
-   "offset": 3700449,
+   "offset": 3706942,
    "length": 993,
    "className": "ModuleScript",
    "source": "src/server/Nearby.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Nest",
-   "offset": 3701442,
-   "length": 168204,
+   "offset": 3707935,
+   "length": 166787,
    "className": "ModuleScript",
    "source": "src/server/Nest.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestArt",
-   "offset": 3869646,
+   "offset": 3874722,
    "length": 11062,
    "className": "ModuleScript",
    "source": "src/server/NestArt.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestCarrots",
-   "offset": 3880708,
+   "offset": 3885784,
    "length": 20450,
    "className": "ModuleScript",
    "source": "src/server/NestCarrots.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestClock",
-   "offset": 3901158,
+   "offset": 3906234,
    "length": 5633,
    "className": "ModuleScript",
    "source": "src/server/NestClock.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestCosy",
-   "offset": 3906791,
-   "length": 415,
+   "offset": 3911867,
+   "length": 306,
    "className": "ModuleScript",
    "source": "src/server/NestCosy.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestDecor",
-   "offset": 3907206,
+   "offset": 3912173,
    "length": 8765,
    "className": "ModuleScript",
    "source": "src/server/NestDecor.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestDoor",
-   "offset": 3915971,
+   "offset": 3920938,
    "length": 12236,
    "className": "ModuleScript",
    "source": "src/server/NestDoor.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestDucks",
-   "offset": 3928207,
+   "offset": 3933174,
    "length": 10598,
    "className": "ModuleScript",
    "source": "src/server/NestDucks.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestExtras",
-   "offset": 3938805,
-   "length": 69638,
+   "offset": 3943772,
+   "length": 69555,
    "className": "ModuleScript",
    "source": "src/server/NestExtras.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestFish",
-   "offset": 4008443,
+   "offset": 4013327,
    "length": 9019,
    "className": "ModuleScript",
    "source": "src/server/NestFish.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestFurniture",
-   "offset": 4017462,
+   "offset": 4022346,
    "length": 21882,
    "className": "ModuleScript",
    "source": "src/server/NestFurniture.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestMoat",
-   "offset": 4039344,
+   "offset": 4044228,
    "length": 12557,
    "className": "ModuleScript",
    "source": "src/server/NestMoat.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestNights",
-   "offset": 4051901,
+   "offset": 4056785,
    "length": 16983,
    "className": "ModuleScript",
    "source": "src/server/NestNights.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestNotice",
-   "offset": 4068884,
-   "length": 3427,
+   "offset": 4073768,
+   "length": 3167,
    "className": "ModuleScript",
    "source": "src/server/NestNotice.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestPetDoor",
-   "offset": 4072311,
+   "offset": 4076935,
    "length": 17221,
    "className": "ModuleScript",
    "source": "src/server/NestPetDoor.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestPizza",
-   "offset": 4089532,
+   "offset": 4094156,
    "length": 7254,
    "className": "ModuleScript",
    "source": "src/server/NestPizza.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestPlay",
-   "offset": 4096786,
+   "offset": 4101410,
    "length": 21635,
    "className": "ModuleScript",
    "source": "src/server/NestPlay.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestStories",
-   "offset": 4118421,
-   "length": 26572,
+   "offset": 4123045,
+   "length": 26614,
    "className": "ModuleScript",
    "source": "src/server/NestStories.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestThemes",
-   "offset": 4144993,
+   "offset": 4149659,
    "length": 32316,
    "className": "ModuleScript",
    "source": "src/server/NestThemes.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestTunnel",
-   "offset": 4177309,
+   "offset": 4181975,
    "length": 12247,
    "className": "ModuleScript",
    "source": "src/server/NestTunnel.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestUnlocks",
-   "offset": 4189556,
+   "offset": 4194222,
    "length": 42612,
    "className": "ModuleScript",
    "source": "src/server/NestUnlocks.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestVeggies",
-   "offset": 4232168,
+   "offset": 4236834,
    "length": 23857,
    "className": "ModuleScript",
    "source": "src/server/NestVeggies.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestWest",
-   "offset": 4256025,
-   "length": 748,
+   "offset": 4260691,
+   "length": 596,
    "className": "ModuleScript",
    "source": "src/server/NestWest.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestYard",
-   "offset": 4256773,
-   "length": 21896,
+   "offset": 4261287,
+   "length": 21314,
    "className": "ModuleScript",
    "source": "src/server/NestYard.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NestYardToys",
-   "offset": 4278669,
+   "offset": 4282601,
    "length": 15060,
    "className": "ModuleScript",
    "source": "src/server/NestYardToys.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NewsOffice",
-   "offset": 4293729,
+   "offset": 4297661,
    "length": 33236,
    "className": "ModuleScript",
    "source": "src/server/NewsOffice.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NewsPages",
-   "offset": 4326965,
+   "offset": 4330897,
    "length": 30856,
    "className": "ModuleScript",
    "source": "src/server/NewsPages.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.NightVisitors",
-   "offset": 4357821,
+   "offset": 4361753,
    "length": 1489,
    "className": "ModuleScript",
    "source": "src/server/NightVisitors.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Obstacles",
-   "offset": 4359310,
+   "offset": 4363242,
    "length": 24792,
    "className": "ModuleScript",
    "source": "src/server/Obstacles.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicCurling",
-   "offset": 4384102,
+   "offset": 4388034,
    "length": 17962,
    "className": "ModuleScript",
    "source": "src/server/OlympicCurling.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicHurdles",
-   "offset": 4402064,
+   "offset": 4405996,
    "length": 15147,
    "className": "ModuleScript",
    "source": "src/server/OlympicHurdles.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicJavelin",
-   "offset": 4417211,
+   "offset": 4421143,
    "length": 12693,
    "className": "ModuleScript",
    "source": "src/server/OlympicJavelin.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicOstrich",
-   "offset": 4429904,
+   "offset": 4433836,
    "length": 17963,
    "className": "ModuleScript",
    "source": "src/server/OlympicOstrich.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicPoleVault",
-   "offset": 4447867,
+   "offset": 4451799,
    "length": 17134,
    "className": "ModuleScript",
    "source": "src/server/OlympicPoleVault.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicSwimming",
-   "offset": 4465001,
+   "offset": 4468933,
    "length": 21355,
    "className": "ModuleScript",
    "source": "src/server/OlympicSwimming.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.OlympicTug",
-   "offset": 4486356,
+   "offset": 4490288,
    "length": 15223,
    "className": "ModuleScript",
    "source": "src/server/OlympicTug.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Paintball",
-   "offset": 4501579,
+   "offset": 4505511,
    "length": 21595,
    "className": "ModuleScript",
    "source": "src/server/Paintball.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PaperBird",
-   "offset": 4523174,
+   "offset": 4527106,
    "length": 10694,
    "className": "ModuleScript",
    "source": "src/server/PaperBird.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Pegasus",
-   "offset": 4533868,
+   "offset": 4537800,
    "length": 42583,
    "className": "ModuleScript",
    "source": "src/server/Pegasus.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PhotoBooth",
-   "offset": 4576451,
+   "offset": 4580383,
    "length": 12589,
    "className": "ModuleScript",
    "source": "src/server/PhotoBooth.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PieContest",
-   "offset": 4589040,
+   "offset": 4592972,
    "length": 2038,
    "className": "ModuleScript",
    "source": "src/server/PieContest.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PieMystery",
-   "offset": 4591078,
+   "offset": 4595010,
    "length": 27421,
    "className": "ModuleScript",
    "source": "src/server/PieMystery.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PigeonRoute",
-   "offset": 4618499,
+   "offset": 4622431,
    "length": 20477,
    "className": "ModuleScript",
    "source": "src/server/PigeonRoute.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PilotJob",
-   "offset": 4638976,
+   "offset": 4642908,
    "length": 11413,
    "className": "ModuleScript",
    "source": "src/server/PilotJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PizzaShop",
-   "offset": 4650389,
+   "offset": 4654321,
    "length": 42100,
    "className": "ModuleScript",
    "source": "src/server/PizzaShop.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PlaceOfTheDay",
-   "offset": 4692489,
+   "offset": 4696421,
    "length": 14253,
    "className": "ModuleScript",
    "source": "src/server/PlaceOfTheDay.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Playground",
-   "offset": 4706742,
+   "offset": 4710674,
    "length": 32076,
    "className": "ModuleScript",
    "source": "src/server/Playground.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PoliceJob",
-   "offset": 4738818,
+   "offset": 4742750,
    "length": 11415,
    "className": "ModuleScript",
    "source": "src/server/PoliceJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PostJob",
-   "offset": 4750233,
+   "offset": 4754165,
    "length": 7675,
    "className": "ModuleScript",
    "source": "src/server/PostJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Poster",
-   "offset": 4757908,
+   "offset": 4761840,
    "length": 3331,
    "className": "ModuleScript",
    "source": "src/server/Poster.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Progression",
-   "offset": 4761239,
+   "offset": 4765171,
    "length": 23256,
    "className": "ModuleScript",
    "source": "src/server/Progression.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.PterodactylEgg",
-   "offset": 4784495,
+   "offset": 4788427,
    "length": 5821,
    "className": "ModuleScript",
    "source": "src/server/PterodactylEgg.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Quests",
-   "offset": 4790316,
+   "offset": 4794248,
    "length": 5723,
    "className": "ModuleScript",
    "source": "src/server/Quests.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.RestaurantJob",
-   "offset": 4796039,
+   "offset": 4799971,
    "length": 16998,
    "className": "ModuleScript",
    "source": "src/server/RestaurantJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.RingFight",
-   "offset": 4813037,
+   "offset": 4816969,
    "length": 34790,
    "className": "ModuleScript",
    "source": "src/server/RingFight.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.RocketJob",
-   "offset": 4847827,
+   "offset": 4851759,
    "length": 12996,
    "className": "ModuleScript",
    "source": "src/server/RocketJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.RooftopRun",
-   "offset": 4860823,
+   "offset": 4864755,
    "length": 32234,
    "className": "ModuleScript",
    "source": "src/server/RooftopRun.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Rooms",
-   "offset": 4893057,
+   "offset": 4896989,
    "length": 2470,
    "className": "ModuleScript",
    "source": "src/server/Rooms.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Save",
-   "offset": 4895527,
+   "offset": 4899459,
    "length": 10981,
    "className": "ModuleScript",
    "source": "src/server/Save.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SecretTitles",
-   "offset": 4906508,
+   "offset": 4910440,
    "length": 3639,
    "className": "ModuleScript",
    "source": "src/server/SecretTitles.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ShopJob",
-   "offset": 4910147,
+   "offset": 4914079,
    "length": 9120,
    "className": "ModuleScript",
    "source": "src/server/ShopJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SidekickSuit",
-   "offset": 4919267,
+   "offset": 4923199,
    "length": 7159,
    "className": "ModuleScript",
    "source": "src/server/SidekickSuit.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SkatingHockey",
-   "offset": 4926426,
+   "offset": 4930358,
    "length": 34523,
    "className": "ModuleScript",
    "source": "src/server/SkatingHockey.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SkatingRink",
-   "offset": 4960949,
+   "offset": 4964881,
    "length": 23718,
    "className": "ModuleScript",
    "source": "src/server/SkatingRink.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Skydive",
-   "offset": 4984667,
+   "offset": 4988599,
    "length": 29402,
    "className": "ModuleScript",
    "source": "src/server/Skydive.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SledHill",
-   "offset": 5014069,
+   "offset": 5018001,
    "length": 17420,
    "className": "ModuleScript",
    "source": "src/server/SledHill.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SlimePet",
-   "offset": 5031489,
+   "offset": 5035421,
    "length": 4889,
    "className": "ModuleScript",
    "source": "src/server/SlimePet.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SlotCars",
-   "offset": 5036378,
+   "offset": 5040310,
    "length": 20091,
    "className": "ModuleScript",
    "source": "src/server/SlotCars.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SnowballField",
-   "offset": 5056469,
+   "offset": 5060401,
    "length": 21286,
    "className": "ModuleScript",
    "source": "src/server/SnowballField.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SpeedLevels",
-   "offset": 5077755,
+   "offset": 5081687,
    "length": 90596,
    "className": "ModuleScript",
    "source": "src/server/SpeedLevels.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SpeedWorld",
-   "offset": 5168351,
+   "offset": 5172283,
    "length": 27756,
    "className": "ModuleScript",
    "source": "src/server/SpeedWorld.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SportsPark",
-   "offset": 5196107,
+   "offset": 5200039,
    "length": 27342,
    "className": "ModuleScript",
    "source": "src/server/SportsPark.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.StatuePose",
-   "offset": 5223449,
+   "offset": 5227381,
    "length": 13820,
    "className": "ModuleScript",
    "source": "src/server/StatuePose.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Stickers",
-   "offset": 5237269,
+   "offset": 5241201,
    "length": 6783,
    "className": "ModuleScript",
    "source": "src/server/Stickers.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SuggestionBox",
-   "offset": 5244052,
+   "offset": 5247984,
    "length": 14146,
    "className": "ModuleScript",
    "source": "src/server/SuggestionBox.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SuperCity",
-   "offset": 5258198,
+   "offset": 5262130,
    "length": 45111,
    "className": "ModuleScript",
    "source": "src/server/SuperCity.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SuperCity2",
-   "offset": 5303309,
+   "offset": 5307241,
    "length": 42230,
    "className": "ModuleScript",
    "source": "src/server/SuperCity2.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SuperCityDisguise",
-   "offset": 5345539,
+   "offset": 5349471,
    "length": 20715,
    "className": "ModuleScript",
    "source": "src/server/SuperCityDisguise.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.SuperDressUp",
-   "offset": 5366254,
+   "offset": 5370186,
    "length": 4236,
    "className": "ModuleScript",
    "source": "src/server/SuperDressUp.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TaxiTown",
-   "offset": 5370490,
+   "offset": 5374422,
    "length": 22965,
    "className": "ModuleScript",
    "source": "src/server/TaxiTown.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TeacherJob",
-   "offset": 5393455,
+   "offset": 5397387,
    "length": 9216,
    "className": "ModuleScript",
    "source": "src/server/TeacherJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TheaterShows",
-   "offset": 5402671,
+   "offset": 5406603,
    "length": 94815,
    "className": "ModuleScript",
    "source": "src/server/TheaterShows.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Tickets",
-   "offset": 5497486,
+   "offset": 5501418,
    "length": 873,
    "className": "ModuleScript",
    "source": "src/server/Tickets.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TimeEgg",
-   "offset": 5498359,
+   "offset": 5502291,
    "length": 41782,
    "className": "ModuleScript",
    "source": "src/server/TimeEgg.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TinyAndTalk",
-   "offset": 5540141,
+   "offset": 5544073,
    "length": 6026,
    "className": "ModuleScript",
    "source": "src/server/TinyAndTalk.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Titles",
-   "offset": 5546167,
+   "offset": 5550099,
    "length": 9854,
    "className": "ModuleScript",
    "source": "src/server/Titles.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Tornado",
-   "offset": 5556021,
+   "offset": 5559953,
    "length": 2039,
    "className": "ModuleScript",
    "source": "src/server/Tornado.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Trails",
-   "offset": 5558060,
+   "offset": 5561992,
    "length": 6214,
    "className": "ModuleScript",
    "source": "src/server/Trails.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TrainStation",
-   "offset": 5564274,
+   "offset": 5568206,
    "length": 11289,
    "className": "ModuleScript",
    "source": "src/server/TrainStation.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TrampolineJudges",
-   "offset": 5575563,
+   "offset": 5579495,
    "length": 19331,
    "className": "ModuleScript",
    "source": "src/server/TrampolineJudges.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TrampolinePark",
-   "offset": 5594894,
+   "offset": 5598826,
    "length": 35498,
    "className": "ModuleScript",
    "source": "src/server/TrampolinePark.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Travel",
-   "offset": 5630392,
-   "length": 4793,
+   "offset": 5634324,
+   "length": 4781,
    "className": "ModuleScript",
    "source": "src/server/Travel.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Treadmills",
-   "offset": 5635185,
+   "offset": 5639105,
    "length": 7018,
    "className": "ModuleScript",
    "source": "src/server/Treadmills.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TreehouseComputer",
-   "offset": 5642203,
+   "offset": 5646123,
    "length": 4708,
    "className": "ModuleScript",
    "source": "src/server/TreehouseComputer.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TreehouseMore",
-   "offset": 5646911,
+   "offset": 5650831,
    "length": 28026,
    "className": "ModuleScript",
    "source": "src/server/TreehouseMore.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.TreehousePoster",
-   "offset": 5674937,
+   "offset": 5678857,
    "length": 6209,
    "className": "ModuleScript",
    "source": "src/server/TreehousePoster.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.UpsideDown",
-   "offset": 5681146,
+   "offset": 5685066,
    "length": 10613,
    "className": "ModuleScript",
    "source": "src/server/UpsideDown.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.VetJob",
-   "offset": 5691759,
+   "offset": 5695679,
    "length": 11577,
    "className": "ModuleScript",
    "source": "src/server/VetJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.VikingRace",
-   "offset": 5703336,
+   "offset": 5707256,
    "length": 22581,
    "className": "ModuleScript",
    "source": "src/server/VikingRace.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.VillainJail",
-   "offset": 5725917,
+   "offset": 5729837,
    "length": 46277,
    "className": "ModuleScript",
    "source": "src/server/VillainJail.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WalkieTalkie",
-   "offset": 5772194,
+   "offset": 5776114,
    "length": 1055,
    "className": "ModuleScript",
    "source": "src/server/WalkieTalkie.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WaterPark",
-   "offset": 5773249,
+   "offset": 5777169,
    "length": 19449,
    "className": "ModuleScript",
    "source": "src/server/WaterPark.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Waves",
-   "offset": 5792698,
+   "offset": 5796618,
    "length": 1544,
    "className": "ModuleScript",
    "source": "src/server/Waves.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.Weather",
-   "offset": 5794242,
+   "offset": 5798162,
    "length": 5630,
    "className": "ModuleScript",
    "source": "src/server/Weather.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WeatherBalloon",
-   "offset": 5799872,
+   "offset": 5803792,
    "length": 10289,
    "className": "ModuleScript",
    "source": "src/server/WeatherBalloon.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WeeklyVote",
-   "offset": 5810161,
+   "offset": 5814081,
    "length": 12380,
    "className": "ModuleScript",
    "source": "src/server/WeeklyVote.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WelcomeMat",
-   "offset": 5822541,
+   "offset": 5826461,
    "length": 6887,
    "className": "ModuleScript",
    "source": "src/server/WelcomeMat.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WhaleWatch",
-   "offset": 5829428,
+   "offset": 5833348,
    "length": 31359,
    "className": "ModuleScript",
    "source": "src/server/WhaleWatch.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WildWestAge",
-   "offset": 5860787,
+   "offset": 5864707,
    "length": 25608,
    "className": "ModuleScript",
    "source": "src/server/WildWestAge.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.WindowJob",
-   "offset": 5886395,
+   "offset": 5890315,
    "length": 9659,
    "className": "ModuleScript",
    "source": "src/server/WindowJob.luau"
   },
   {
    "name": "ServerScriptService.BirdObby.ZooJob",
-   "offset": 5896054,
+   "offset": 5899974,
    "length": 16812,
    "className": "ModuleScript",
    "source": "src/server/ZooJob.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.AdventuresClient",
-   "offset": 5912866,
+   "offset": 5916786,
    "length": 4513,
    "className": "ModuleScript",
    "source": "src/client/AdventuresClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Ambience",
-   "offset": 5917379,
+   "offset": 5921299,
    "length": 4664,
    "className": "ModuleScript",
    "source": "src/client/Ambience.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Arcade",
-   "offset": 5922043,
+   "offset": 5925963,
    "length": 42576,
    "className": "ModuleScript",
    "source": "src/client/Arcade.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ArcadeCabinetsClient",
-   "offset": 5964619,
+   "offset": 5968539,
    "length": 58904,
    "className": "ModuleScript",
    "source": "src/client/ArcadeCabinetsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ArcadeDanceMatClient",
-   "offset": 6023523,
+   "offset": 6027443,
    "length": 12252,
    "className": "ModuleScript",
    "source": "src/client/ArcadeDanceMatClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ArcadeHallClient",
-   "offset": 6035775,
+   "offset": 6039695,
    "length": 5824,
    "className": "ModuleScript",
    "source": "src/client/ArcadeHallClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ArcadeMore",
-   "offset": 6041599,
+   "offset": 6045519,
    "length": 36199,
    "className": "ModuleScript",
    "source": "src/client/ArcadeMore.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ArcadeScreensClient",
-   "offset": 6077798,
+   "offset": 6081718,
    "length": 32187,
    "className": "ModuleScript",
    "source": "src/client/ArcadeScreensClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BabyPartyClient",
-   "offset": 6109985,
+   "offset": 6113905,
    "length": 9699,
    "className": "ModuleScript",
    "source": "src/client/BabyPartyClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BabyScreen",
-   "offset": 6119684,
+   "offset": 6123604,
    "length": 26994,
    "className": "ModuleScript",
    "source": "src/client/BabyScreen.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BackpackClient",
-   "offset": 6146678,
+   "offset": 6150598,
    "length": 9447,
    "className": "ModuleScript",
    "source": "src/client/BackpackClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleClient",
-   "offset": 6156125,
+   "offset": 6160045,
    "length": 10852,
    "className": "ModuleScript",
    "source": "src/client/BattleClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleRoyaleAmmo",
-   "offset": 6166977,
+   "offset": 6170897,
    "length": 5056,
    "className": "ModuleScript",
    "source": "src/client/BattleRoyaleAmmo.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleRoyaleBuild",
-   "offset": 6172033,
+   "offset": 6175953,
    "length": 6850,
    "className": "ModuleScript",
    "source": "src/client/BattleRoyaleBuild.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleRoyaleClient",
-   "offset": 6178883,
+   "offset": 6182803,
    "length": 26279,
    "className": "ModuleScript",
    "source": "src/client/BattleRoyaleClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleRoyaleHud",
-   "offset": 6205162,
+   "offset": 6209082,
    "length": 20155,
    "className": "ModuleScript",
    "source": "src/client/BattleRoyaleHud.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BattleRoyaleLobby",
-   "offset": 6225317,
+   "offset": 6229237,
    "length": 10178,
    "className": "ModuleScript",
    "source": "src/client/BattleRoyaleLobby.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BingoClient",
-   "offset": 6235495,
+   "offset": 6239415,
    "length": 8631,
    "className": "ModuleScript",
    "source": "src/client/BingoClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirbieBattleClient",
-   "offset": 6244126,
+   "offset": 6248046,
    "length": 10698,
    "className": "ModuleScript",
    "source": "src/client/BirbieBattleClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirbieBoxClient",
-   "offset": 6254824,
+   "offset": 6258744,
    "length": 9913,
    "className": "ModuleScript",
    "source": "src/client/BirbieBoxClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirbieClient",
-   "offset": 6264737,
+   "offset": 6268657,
    "length": 23577,
    "className": "ModuleScript",
    "source": "src/client/BirbieClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirbieFunClient",
-   "offset": 6288314,
+   "offset": 6292234,
    "length": 5315,
    "className": "ModuleScript",
    "source": "src/client/BirbieFunClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirdCalendarClient",
-   "offset": 6293629,
+   "offset": 6297549,
    "length": 12469,
    "className": "ModuleScript",
    "source": "src/client/BirdCalendarClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirdJobsClient",
-   "offset": 6306098,
+   "offset": 6310018,
    "length": 21553,
    "className": "ModuleScript",
    "source": "src/client/BirdJobsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BirdMediaClient",
-   "offset": 6327651,
+   "offset": 6331571,
    "length": 17950,
    "className": "ModuleScript",
    "source": "src/client/BirdMediaClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BonusClient",
-   "offset": 6345601,
+   "offset": 6349521,
    "length": 4927,
    "className": "ModuleScript",
    "source": "src/client/BonusClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BonusPickClient",
-   "offset": 6350528,
+   "offset": 6354448,
    "length": 4196,
    "className": "ModuleScript",
    "source": "src/client/BonusPickClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BossClient",
-   "offset": 6354724,
+   "offset": 6358644,
    "length": 7913,
    "className": "ModuleScript",
    "source": "src/client/BossClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.BoxFortClient",
-   "offset": 6362637,
+   "offset": 6366557,
    "length": 9171,
    "className": "ModuleScript",
    "source": "src/client/BoxFortClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CampingClient",
-   "offset": 6371808,
+   "offset": 6375728,
    "length": 1324,
    "className": "ModuleScript",
    "source": "src/client/CampingClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CartoonClient",
-   "offset": 6373132,
+   "offset": 6377052,
    "length": 28045,
    "className": "ModuleScript",
    "source": "src/client/CartoonClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ChutesClient",
-   "offset": 6401177,
+   "offset": 6405097,
    "length": 3613,
    "className": "ModuleScript",
    "source": "src/client/ChutesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Cinema3DClient",
-   "offset": 6404790,
+   "offset": 6408710,
    "length": 4981,
    "className": "ModuleScript",
    "source": "src/client/Cinema3DClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ClimbingWallClient",
-   "offset": 6409771,
+   "offset": 6413691,
    "length": 12168,
    "className": "ModuleScript",
    "source": "src/client/ClimbingWallClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ClubhouseClient",
-   "offset": 6421939,
+   "offset": 6425859,
    "length": 4105,
    "className": "ModuleScript",
    "source": "src/client/ClubhouseClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CoasterRide",
-   "offset": 6426044,
+   "offset": 6429964,
    "length": 10702,
    "className": "ModuleScript",
    "source": "src/client/CoasterRide.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ColosseumClient",
-   "offset": 6436746,
+   "offset": 6440666,
    "length": 9446,
    "className": "ModuleScript",
    "source": "src/client/ColosseumClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ComicCardsClient",
-   "offset": 6446192,
+   "offset": 6450112,
    "length": 13625,
    "className": "ModuleScript",
    "source": "src/client/ComicCardsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionLifeClient",
-   "offset": 6459817,
+   "offset": 6463737,
    "length": 13487,
    "className": "ModuleScript",
    "source": "src/client/CompanionLifeClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionSongsClient",
-   "offset": 6473304,
+   "offset": 6477224,
    "length": 4086,
    "className": "ModuleScript",
    "source": "src/client/CompanionSongsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionTricksClient",
-   "offset": 6477390,
+   "offset": 6481310,
    "length": 3451,
    "className": "ModuleScript",
    "source": "src/client/CompanionTricksClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionTripsClient",
-   "offset": 6480841,
+   "offset": 6484761,
    "length": 8219,
    "className": "ModuleScript",
    "source": "src/client/CompanionTripsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionVariantsClient",
-   "offset": 6489060,
+   "offset": 6492980,
    "length": 8661,
    "className": "ModuleScript",
    "source": "src/client/CompanionVariantsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CompanionYogaClient",
-   "offset": 6497721,
+   "offset": 6501641,
    "length": 1770,
    "className": "ModuleScript",
    "source": "src/client/CompanionYogaClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.CustomWearClient",
-   "offset": 6499491,
+   "offset": 6503411,
    "length": 6228,
    "className": "ModuleScript",
    "source": "src/client/CustomWearClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DailyClient",
-   "offset": 6505719,
+   "offset": 6509639,
    "length": 5810,
    "className": "ModuleScript",
    "source": "src/client/DailyClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DanceClient",
-   "offset": 6511529,
+   "offset": 6515449,
    "length": 5731,
    "className": "ModuleScript",
    "source": "src/client/DanceClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DanceOffClient",
-   "offset": 6517260,
+   "offset": 6521180,
    "length": 5467,
    "className": "ModuleScript",
    "source": "src/client/DanceOffClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DefenseClient",
-   "offset": 6522727,
+   "offset": 6526647,
    "length": 18973,
    "className": "ModuleScript",
    "source": "src/client/DefenseClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DefenseExtras",
-   "offset": 6541700,
+   "offset": 6545620,
    "length": 12076,
    "className": "ModuleScript",
    "source": "src/client/DefenseExtras.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DinoAge2Client",
-   "offset": 6553776,
+   "offset": 6557696,
    "length": 6373,
    "className": "ModuleScript",
    "source": "src/client/DinoAge2Client.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DodoIslandClient",
-   "offset": 6560149,
+   "offset": 6564069,
    "length": 988,
    "className": "ModuleScript",
    "source": "src/client/DodoIslandClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DogChaseClient",
-   "offset": 6561137,
+   "offset": 6565057,
    "length": 6179,
    "className": "ModuleScript",
    "source": "src/client/DogChaseClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DragonStudio",
-   "offset": 6567316,
+   "offset": 6571236,
    "length": 17678,
    "className": "ModuleScript",
    "source": "src/client/DragonStudio.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.DramaClient",
-   "offset": 6584994,
+   "offset": 6588914,
    "length": 15981,
    "className": "ModuleScript",
    "source": "src/client/DramaClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.EgyptAgeClient",
-   "offset": 6600975,
+   "offset": 6604895,
    "length": 3978,
    "className": "ModuleScript",
    "source": "src/client/EgyptAgeClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.EmblemClient",
-   "offset": 6604953,
+   "offset": 6608873,
    "length": 9910,
    "className": "ModuleScript",
    "source": "src/client/EmblemClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.EmoteWheelClient",
-   "offset": 6614863,
+   "offset": 6618783,
    "length": 8937,
    "className": "ModuleScript",
    "source": "src/client/EmoteWheelClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Extras",
-   "offset": 6623800,
+   "offset": 6627720,
    "length": 64390,
    "className": "ModuleScript",
    "source": "src/client/Extras.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.FavNestsClient",
-   "offset": 6688190,
+   "offset": 6692110,
    "length": 4709,
    "className": "ModuleScript",
    "source": "src/client/FavNestsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.FilmCartoonClient",
-   "offset": 6692899,
+   "offset": 6696819,
    "length": 15180,
    "className": "ModuleScript",
    "source": "src/client/FilmCartoonClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.FireworksClient",
-   "offset": 6708079,
+   "offset": 6711999,
    "length": 22512,
    "className": "ModuleScript",
    "source": "src/client/FireworksClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Flight",
-   "offset": 6730591,
+   "offset": 6734511,
    "length": 16652,
    "className": "ModuleScript",
    "source": "src/client/Flight.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.FortuneClient",
-   "offset": 6747243,
+   "offset": 6751163,
    "length": 3243,
    "className": "ModuleScript",
    "source": "src/client/FortuneClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.FurnitureClient",
-   "offset": 6750486,
+   "offset": 6754406,
    "length": 11943,
    "className": "ModuleScript",
    "source": "src/client/FurnitureClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GameBeatenClient",
-   "offset": 6762429,
+   "offset": 6766349,
    "length": 5888,
    "className": "ModuleScript",
    "source": "src/client/GameBeatenClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GameShowClient",
-   "offset": 6768317,
+   "offset": 6772237,
    "length": 9394,
    "className": "ModuleScript",
    "source": "src/client/GameShowClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Games3DClient",
-   "offset": 6777711,
+   "offset": 6781631,
    "length": 8320,
    "className": "ModuleScript",
    "source": "src/client/Games3DClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GamesDartsClient",
-   "offset": 6786031,
+   "offset": 6789951,
    "length": 15920,
    "className": "ModuleScript",
    "source": "src/client/GamesDartsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GiantPterodactylClient",
-   "offset": 6801951,
+   "offset": 6805871,
    "length": 10827,
    "className": "ModuleScript",
    "source": "src/client/GiantPterodactylClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GoldenEggClient",
-   "offset": 6812778,
+   "offset": 6816698,
    "length": 7584,
    "className": "ModuleScript",
    "source": "src/client/GoldenEggClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GolfEditorClient",
-   "offset": 6820362,
+   "offset": 6824282,
    "length": 4218,
    "className": "ModuleScript",
    "source": "src/client/GolfEditorClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.GuideClient",
-   "offset": 6824580,
-   "length": 82599,
+   "offset": 6828500,
+   "length": 80761,
    "className": "ModuleScript",
    "source": "src/client/GuideClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.HandshakeClient",
-   "offset": 6907179,
+   "offset": 6909261,
    "length": 1202,
    "className": "ModuleScript",
    "source": "src/client/HandshakeClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.HeroDesignClient",
-   "offset": 6908381,
+   "offset": 6910463,
    "length": 5606,
    "className": "ModuleScript",
    "source": "src/client/HeroDesignClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.HotSauceClient",
-   "offset": 6913987,
+   "offset": 6916069,
    "length": 12025,
    "className": "ModuleScript",
    "source": "src/client/HotSauceClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Hud",
-   "offset": 6926012,
+   "offset": 6928094,
    "length": 19135,
    "className": "ModuleScript",
    "source": "src/client/Hud.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.HudLayout",
-   "offset": 6945147,
+   "offset": 6947229,
    "length": 3138,
    "className": "ModuleScript",
    "source": "src/client/HudLayout.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.IceAge2Client",
-   "offset": 6948285,
+   "offset": 6950367,
    "length": 9195,
    "className": "ModuleScript",
    "source": "src/client/IceAge2Client.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.IceAgeClient",
-   "offset": 6957480,
+   "offset": 6959562,
    "length": 7199,
    "className": "ModuleScript",
    "source": "src/client/IceAgeClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.KartGarageClient",
-   "offset": 6964679,
+   "offset": 6966761,
    "length": 7627,
    "className": "ModuleScript",
    "source": "src/client/KartGarageClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.KiteClient",
-   "offset": 6972306,
+   "offset": 6974388,
    "length": 6285,
    "className": "ModuleScript",
    "source": "src/client/KiteClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.KnightsAge2Client",
-   "offset": 6978591,
+   "offset": 6980673,
    "length": 6507,
    "className": "ModuleScript",
    "source": "src/client/KnightsAge2Client.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.KnightsAgeClient",
-   "offset": 6985098,
+   "offset": 6987180,
    "length": 7806,
    "className": "ModuleScript",
    "source": "src/client/KnightsAgeClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.KnightsTrainingClient",
-   "offset": 6992904,
+   "offset": 6994986,
    "length": 25591,
    "className": "ModuleScript",
    "source": "src/client/KnightsTrainingClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LagCheckClient",
-   "offset": 7018495,
+   "offset": 7020577,
    "length": 4958,
    "className": "ModuleScript",
    "source": "src/client/LagCheckClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LaserTagClient",
-   "offset": 7023453,
+   "offset": 7025535,
    "length": 4946,
    "className": "ModuleScript",
    "source": "src/client/LaserTagClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LibraryClient",
-   "offset": 7028399,
+   "offset": 7030481,
    "length": 12907,
    "className": "ModuleScript",
    "source": "src/client/LibraryClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LightUp",
-   "offset": 7041306,
+   "offset": 7043388,
    "length": 554,
    "className": "ModuleScript",
    "source": "src/client/LightUp.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LikesTestClient",
-   "offset": 7041860,
+   "offset": 7043942,
    "length": 5610,
    "className": "ModuleScript",
    "source": "src/client/LikesTestClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LooksClient",
-   "offset": 7047470,
+   "offset": 7049552,
    "length": 8572,
    "className": "ModuleScript",
    "source": "src/client/LooksClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.LostPetsClient",
-   "offset": 7056042,
+   "offset": 7058124,
    "length": 3216,
    "className": "ModuleScript",
    "source": "src/client/LostPetsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Main",
-   "offset": 7059258,
+   "offset": 7061340,
    "length": 3831,
    "className": "LocalScript",
    "source": "src/client/Main.client.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.MovieNightClient",
-   "offset": 7063089,
+   "offset": 7065171,
    "length": 7882,
    "className": "ModuleScript",
    "source": "src/client/MovieNightClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.MovieStationClient",
-   "offset": 7070971,
+   "offset": 7073053,
    "length": 15957,
    "className": "ModuleScript",
    "source": "src/client/MovieStationClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.MuseumBirdsClient",
-   "offset": 7086928,
+   "offset": 7089010,
    "length": 8315,
    "className": "ModuleScript",
    "source": "src/client/MuseumBirdsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.MuseumTourClient",
-   "offset": 7095243,
+   "offset": 7097325,
    "length": 15711,
    "className": "ModuleScript",
    "source": "src/client/MuseumTourClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Music",
-   "offset": 7110954,
+   "offset": 7113036,
    "length": 4396,
    "className": "ModuleScript",
    "source": "src/client/Music.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestCartoon",
-   "offset": 7115350,
+   "offset": 7117432,
    "length": 5721,
    "className": "ModuleScript",
    "source": "src/client/NestCartoon.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestClockClient",
-   "offset": 7121071,
+   "offset": 7123153,
    "length": 5704,
    "className": "ModuleScript",
    "source": "src/client/NestClockClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestFlagClient",
-   "offset": 7126775,
+   "offset": 7128857,
    "length": 5333,
    "className": "ModuleScript",
    "source": "src/client/NestFlagClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestGolf",
-   "offset": 7132108,
+   "offset": 7134190,
    "length": 5550,
    "className": "ModuleScript",
    "source": "src/client/NestGolf.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestMailboxClient",
-   "offset": 7137658,
+   "offset": 7139740,
    "length": 5546,
    "className": "ModuleScript",
    "source": "src/client/NestMailboxClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestNightsClient",
-   "offset": 7143204,
+   "offset": 7145286,
    "length": 7021,
    "className": "ModuleScript",
    "source": "src/client/NestNightsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestToys",
-   "offset": 7150225,
+   "offset": 7152307,
    "length": 7263,
    "className": "ModuleScript",
    "source": "src/client/NestToys.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestTunnelClient",
-   "offset": 7157488,
+   "offset": 7159570,
    "length": 3317,
    "className": "ModuleScript",
    "source": "src/client/NestTunnelClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NestYardClient",
-   "offset": 7160805,
+   "offset": 7162887,
    "length": 6869,
    "className": "ModuleScript",
    "source": "src/client/NestYardClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NewsClient",
-   "offset": 7167674,
+   "offset": 7169756,
    "length": 47121,
    "className": "ModuleScript",
    "source": "src/client/NewsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.NightOwls",
-   "offset": 7214795,
+   "offset": 7216877,
    "length": 4852,
    "className": "ModuleScript",
    "source": "src/client/NightOwls.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.OlympicsClient",
-   "offset": 7219647,
+   "offset": 7221729,
    "length": 12361,
    "className": "ModuleScript",
    "source": "src/client/OlympicsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Pads",
-   "offset": 7232008,
+   "offset": 7234090,
    "length": 3948,
    "className": "ModuleScript",
    "source": "src/client/Pads.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ParkRidesClient",
-   "offset": 7235956,
+   "offset": 7238038,
    "length": 5256,
    "className": "ModuleScript",
    "source": "src/client/ParkRidesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PegasusClient",
-   "offset": 7241212,
+   "offset": 7243294,
    "length": 16794,
    "className": "ModuleScript",
    "source": "src/client/PegasusClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PetStickers",
-   "offset": 7258006,
+   "offset": 7260088,
    "length": 4368,
    "className": "ModuleScript",
    "source": "src/client/PetStickers.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PhotoBoothClient",
-   "offset": 7262374,
+   "offset": 7264456,
    "length": 6306,
    "className": "ModuleScript",
    "source": "src/client/PhotoBoothClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PhotoMode",
-   "offset": 7268680,
+   "offset": 7270762,
    "length": 6187,
    "className": "ModuleScript",
    "source": "src/client/PhotoMode.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PieMysteryClient",
-   "offset": 7274867,
+   "offset": 7276949,
    "length": 13469,
    "className": "ModuleScript",
    "source": "src/client/PieMysteryClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Pies",
-   "offset": 7288336,
+   "offset": 7290418,
    "length": 44926,
    "className": "ModuleScript",
    "source": "src/client/Pies.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PlaceOfTheDayClient",
-   "offset": 7333262,
+   "offset": 7335344,
    "length": 7191,
    "className": "ModuleScript",
    "source": "src/client/PlaceOfTheDayClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.PosterClient",
-   "offset": 7340453,
+   "offset": 7342535,
    "length": 22288,
    "className": "ModuleScript",
    "source": "src/client/PosterClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Quack",
-   "offset": 7362741,
+   "offset": 7364823,
    "length": 37509,
    "className": "ModuleScript",
    "source": "src/client/Quack.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.RidesClient",
-   "offset": 7400250,
+   "offset": 7402332,
    "length": 10796,
    "className": "ModuleScript",
    "source": "src/client/RidesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.RingFightClient",
-   "offset": 7411046,
+   "offset": 7413128,
    "length": 3461,
    "className": "ModuleScript",
    "source": "src/client/RingFightClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.RoomsClient",
-   "offset": 7414507,
+   "offset": 7416589,
    "length": 8519,
    "className": "ModuleScript",
    "source": "src/client/RoomsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Sandwich",
-   "offset": 7423026,
+   "offset": 7425108,
    "length": 3190,
    "className": "ModuleScript",
    "source": "src/client/Sandwich.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SecretTitlesClient",
-   "offset": 7426216,
+   "offset": 7428298,
    "length": 4139,
    "className": "ModuleScript",
    "source": "src/client/SecretTitlesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Shop",
-   "offset": 7430355,
+   "offset": 7432437,
    "length": 72455,
    "className": "ModuleScript",
    "source": "src/client/Shop.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SidekickSuitClient",
-   "offset": 7502810,
+   "offset": 7504892,
    "length": 12027,
    "className": "ModuleScript",
    "source": "src/client/SidekickSuitClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SkatingHockeyClient",
-   "offset": 7514837,
+   "offset": 7516919,
    "length": 6164,
    "className": "ModuleScript",
    "source": "src/client/SkatingHockeyClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SkatingRinkClient",
-   "offset": 7521001,
+   "offset": 7523083,
    "length": 7658,
    "className": "ModuleScript",
    "source": "src/client/SkatingRinkClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SkyShow",
-   "offset": 7528659,
+   "offset": 7530741,
    "length": 9968,
    "className": "ModuleScript",
    "source": "src/client/SkyShow.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SkydiveClient",
-   "offset": 7538627,
+   "offset": 7540709,
    "length": 19372,
    "className": "ModuleScript",
    "source": "src/client/SkydiveClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SledHillClient",
-   "offset": 7557999,
+   "offset": 7560081,
    "length": 6567,
    "className": "ModuleScript",
    "source": "src/client/SledHillClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SleepoverClient",
-   "offset": 7564566,
+   "offset": 7566648,
    "length": 4252,
    "className": "ModuleScript",
    "source": "src/client/SleepoverClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SoundCheckClient",
-   "offset": 7568818,
+   "offset": 7570900,
    "length": 1439,
    "className": "ModuleScript",
    "source": "src/client/SoundCheckClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SpawnFacing",
-   "offset": 7570257,
+   "offset": 7572339,
    "length": 2498,
    "className": "ModuleScript",
    "source": "src/client/SpawnFacing.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SpeedMoversClient",
-   "offset": 7572755,
+   "offset": 7574837,
    "length": 6216,
    "className": "ModuleScript",
    "source": "src/client/SpeedMoversClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SpeedWorldClient",
-   "offset": 7578971,
+   "offset": 7581053,
    "length": 23501,
    "className": "ModuleScript",
    "source": "src/client/SpeedWorldClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SportsClient",
-   "offset": 7602472,
+   "offset": 7604554,
    "length": 1985,
    "className": "ModuleScript",
    "source": "src/client/SportsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.StatuePoseClient",
-   "offset": 7604457,
+   "offset": 7606539,
    "length": 3201,
    "className": "ModuleScript",
    "source": "src/client/StatuePoseClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SuggestionBoxClient",
-   "offset": 7607658,
+   "offset": 7609740,
    "length": 8886,
    "className": "ModuleScript",
    "source": "src/client/SuggestionBoxClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SuperCity2Client",
-   "offset": 7616544,
+   "offset": 7618626,
    "length": 10963,
    "className": "ModuleScript",
    "source": "src/client/SuperCity2Client.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SuperCityClient",
-   "offset": 7627507,
+   "offset": 7629589,
    "length": 6807,
    "className": "ModuleScript",
    "source": "src/client/SuperCityClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SuperHeroEmotes",
-   "offset": 7634314,
+   "offset": 7636396,
    "length": 4638,
    "className": "ModuleScript",
    "source": "src/client/SuperHeroEmotes.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.SurfClient",
-   "offset": 7638952,
+   "offset": 7641034,
    "length": 6310,
    "className": "ModuleScript",
    "source": "src/client/SurfClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TableGames",
-   "offset": 7645262,
+   "offset": 7647344,
    "length": 16511,
    "className": "ModuleScript",
    "source": "src/client/TableGames.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.Telescope",
-   "offset": 7661773,
+   "offset": 7663855,
    "length": 7741,
    "className": "ModuleScript",
    "source": "src/client/Telescope.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TheaterClient",
-   "offset": 7669514,
+   "offset": 7671596,
    "length": 1727,
    "className": "ModuleScript",
    "source": "src/client/TheaterClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TimeCrownClient",
-   "offset": 7671241,
+   "offset": 7673323,
    "length": 2939,
    "className": "ModuleScript",
    "source": "src/client/TimeCrownClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TimeEggClient",
-   "offset": 7674180,
+   "offset": 7676262,
    "length": 7831,
    "className": "ModuleScript",
    "source": "src/client/TimeEggClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TimeOfDay",
-   "offset": 7682011,
+   "offset": 7684093,
    "length": 3954,
    "className": "ModuleScript",
    "source": "src/client/TimeOfDay.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TitleStyleClient",
-   "offset": 7685965,
+   "offset": 7688047,
    "length": 2203,
    "className": "ModuleScript",
    "source": "src/client/TitleStyleClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TitlesClient",
-   "offset": 7688168,
+   "offset": 7690250,
    "length": 10909,
    "className": "ModuleScript",
    "source": "src/client/TitlesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TornadoClient",
-   "offset": 7699077,
+   "offset": 7701159,
    "length": 5682,
    "className": "ModuleScript",
    "source": "src/client/TornadoClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TrampolineJudgesClient",
-   "offset": 7704759,
+   "offset": 7706841,
    "length": 6371,
    "className": "ModuleScript",
    "source": "src/client/TrampolineJudgesClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TrampolineParkClient",
-   "offset": 7711130,
+   "offset": 7713212,
    "length": 15846,
    "className": "ModuleScript",
    "source": "src/client/TrampolineParkClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TreadmillsClient",
-   "offset": 7726976,
+   "offset": 7729058,
    "length": 3769,
    "className": "ModuleScript",
    "source": "src/client/TreadmillsClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.TreehouseRainClient",
-   "offset": 7730745,
+   "offset": 7732827,
    "length": 2516,
    "className": "ModuleScript",
    "source": "src/client/TreehouseRainClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.VikingRaceClient",
-   "offset": 7733261,
+   "offset": 7735343,
    "length": 11818,
    "className": "ModuleScript",
    "source": "src/client/VikingRaceClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.VillainJailClient",
-   "offset": 7745079,
+   "offset": 7747161,
    "length": 14259,
    "className": "ModuleScript",
    "source": "src/client/VillainJailClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.WalkieClient",
-   "offset": 7759338,
+   "offset": 7761420,
    "length": 3862,
    "className": "ModuleScript",
    "source": "src/client/WalkieClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.WeatherBalloonClient",
-   "offset": 7763200,
+   "offset": 7765282,
    "length": 15088,
    "className": "ModuleScript",
    "source": "src/client/WeatherBalloonClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.WeatherClient",
-   "offset": 7778288,
+   "offset": 7780370,
    "length": 11776,
    "className": "ModuleScript",
    "source": "src/client/WeatherClient.luau"
   },
   {
    "name": "StarterPlayer.StarterPlayerScripts.BirdObby.ZiplineRide",
-   "offset": 7790064,
+   "offset": 7792146,
    "length": 2557,
    "className": "ModuleScript",
    "source": "src/client/ZiplineRide.luau"
@@ -4074,834 +4081,839 @@
         "chunk": 141
        },
        {
-        "name": "GameBeaten",
+        "name": "FunnyBillboards",
         "className": "ModuleScript",
         "chunk": 142
        },
        {
-        "name": "GameShow",
+        "name": "GameBeaten",
         "className": "ModuleScript",
         "chunk": 143
        },
        {
-        "name": "GamesDarts",
+        "name": "GameShow",
         "className": "ModuleScript",
         "chunk": 144
        },
        {
-        "name": "GamesMore",
+        "name": "GamesDarts",
         "className": "ModuleScript",
         "chunk": 145
        },
        {
-        "name": "GamesRoom",
+        "name": "GamesMore",
         "className": "ModuleScript",
         "chunk": 146
        },
        {
-        "name": "GamesRoom3D",
+        "name": "GamesRoom",
         "className": "ModuleScript",
         "chunk": 147
        },
        {
-        "name": "GiantCheckers",
+        "name": "GamesRoom3D",
         "className": "ModuleScript",
         "chunk": 148
        },
        {
-        "name": "GiantChess",
+        "name": "GiantCheckers",
         "className": "ModuleScript",
         "chunk": 149
        },
        {
-        "name": "GiantJenga",
+        "name": "GiantChess",
         "className": "ModuleScript",
         "chunk": 150
        },
        {
-        "name": "GiantPterodactyl",
+        "name": "GiantJenga",
         "className": "ModuleScript",
         "chunk": 151
        },
        {
-        "name": "Glitch",
+        "name": "GiantPterodactyl",
         "className": "ModuleScript",
         "chunk": 152
        },
        {
-        "name": "GlowFortune",
+        "name": "Glitch",
         "className": "ModuleScript",
         "chunk": 153
        },
        {
-        "name": "GoKarts",
+        "name": "GlowFortune",
         "className": "ModuleScript",
         "chunk": 154
        },
        {
-        "name": "GoldenEgg",
+        "name": "GoKarts",
         "className": "ModuleScript",
         "chunk": 155
        },
        {
-        "name": "GolfCaddy",
+        "name": "GoldenEgg",
         "className": "ModuleScript",
         "chunk": 156
        },
        {
-        "name": "Guide",
+        "name": "GolfCaddy",
         "className": "ModuleScript",
         "chunk": 157
        },
        {
-        "name": "HairJob",
+        "name": "Guide",
         "className": "ModuleScript",
         "chunk": 158
        },
        {
-        "name": "Handshake",
+        "name": "HairJob",
         "className": "ModuleScript",
         "chunk": 159
        },
        {
-        "name": "HeroEmotes",
+        "name": "Handshake",
         "className": "ModuleScript",
         "chunk": 160
        },
        {
-        "name": "HeroSuit",
+        "name": "HeroEmotes",
         "className": "ModuleScript",
         "chunk": 161
        },
        {
-        "name": "HotSauce",
+        "name": "HeroSuit",
         "className": "ModuleScript",
         "chunk": 162
        },
        {
-        "name": "IceAge",
+        "name": "HotSauce",
         "className": "ModuleScript",
         "chunk": 163
        },
        {
-        "name": "IceAge2",
+        "name": "IceAge",
         "className": "ModuleScript",
         "chunk": 164
        },
        {
-        "name": "IceCreamJob",
+        "name": "IceAge2",
         "className": "ModuleScript",
         "chunk": 165
        },
        {
-        "name": "Jailbreak",
+        "name": "IceCreamJob",
         "className": "ModuleScript",
         "chunk": 166
        },
        {
-        "name": "JobTown",
+        "name": "Jailbreak",
         "className": "ModuleScript",
         "chunk": 167
        },
        {
-        "name": "KartGarage",
+        "name": "JobTown",
         "className": "ModuleScript",
         "chunk": 168
        },
        {
-        "name": "KiteHill",
+        "name": "KartGarage",
         "className": "ModuleScript",
         "chunk": 169
        },
        {
-        "name": "KnightsAge",
+        "name": "KiteHill",
         "className": "ModuleScript",
         "chunk": 170
        },
        {
-        "name": "KnightsAge2",
+        "name": "KnightsAge",
         "className": "ModuleScript",
         "chunk": 171
        },
        {
-        "name": "KnightsTraining",
+        "name": "KnightsAge2",
         "className": "ModuleScript",
         "chunk": 172
        },
        {
-        "name": "LagCheck",
+        "name": "KnightsTraining",
         "className": "ModuleScript",
         "chunk": 173
        },
        {
-        "name": "LaserTag",
+        "name": "LagCheck",
         "className": "ModuleScript",
         "chunk": 174
        },
        {
-        "name": "Leaderboard",
+        "name": "LaserTag",
         "className": "ModuleScript",
         "chunk": 175
        },
        {
-        "name": "LibraryMaze",
+        "name": "Leaderboard",
         "className": "ModuleScript",
         "chunk": 176
        },
        {
-        "name": "LifeguardJob",
+        "name": "LibraryMaze",
         "className": "ModuleScript",
         "chunk": 177
        },
        {
-        "name": "LikesTest",
+        "name": "LifeguardJob",
         "className": "ModuleScript",
         "chunk": 178
        },
        {
-        "name": "LooksCamera",
+        "name": "LikesTest",
         "className": "ModuleScript",
         "chunk": 179
        },
        {
-        "name": "LostPets",
+        "name": "LooksCamera",
         "className": "ModuleScript",
         "chunk": 180
        },
        {
-        "name": "LuckyClover",
+        "name": "LostPets",
         "className": "ModuleScript",
         "chunk": 181
        },
        {
-        "name": "Magnets",
+        "name": "LuckyClover",
         "className": "ModuleScript",
         "chunk": 182
        },
        {
-        "name": "Mail",
+        "name": "Magnets",
         "className": "ModuleScript",
         "chunk": 183
        },
        {
-        "name": "MazeGen",
+        "name": "Mail",
         "className": "ModuleScript",
         "chunk": 184
        },
        {
-        "name": "Megaphone",
+        "name": "MazeGen",
         "className": "ModuleScript",
         "chunk": 185
        },
        {
-        "name": "MineCoaster",
+        "name": "Megaphone",
         "className": "ModuleScript",
         "chunk": 186
        },
        {
-        "name": "MissileDrop",
+        "name": "MineCoaster",
         "className": "ModuleScript",
         "chunk": 187
        },
        {
-        "name": "MoleTunnels",
+        "name": "MissileDrop",
         "className": "ModuleScript",
         "chunk": 188
        },
        {
-        "name": "Monorail",
+        "name": "MoleTunnels",
         "className": "ModuleScript",
         "chunk": 189
        },
        {
-        "name": "MovieNight",
+        "name": "Monorail",
         "className": "ModuleScript",
         "chunk": 190
        },
        {
-        "name": "MovieStation",
+        "name": "MovieNight",
         "className": "ModuleScript",
         "chunk": 191
        },
        {
-        "name": "Museum",
+        "name": "MovieStation",
         "className": "ModuleScript",
         "chunk": 192
        },
        {
-        "name": "MuseumBirds",
+        "name": "Museum",
         "className": "ModuleScript",
         "chunk": 193
        },
        {
-        "name": "MuseumExtras",
+        "name": "MuseumBirds",
         "className": "ModuleScript",
         "chunk": 194
        },
        {
-        "name": "MusicalChairs",
+        "name": "MuseumExtras",
         "className": "ModuleScript",
         "chunk": 195
        },
        {
-        "name": "Nearby",
+        "name": "MusicalChairs",
         "className": "ModuleScript",
         "chunk": 196
        },
        {
-        "name": "Nest",
+        "name": "Nearby",
         "className": "ModuleScript",
         "chunk": 197
        },
        {
-        "name": "NestArt",
+        "name": "Nest",
         "className": "ModuleScript",
         "chunk": 198
        },
        {
-        "name": "NestCarrots",
+        "name": "NestArt",
         "className": "ModuleScript",
         "chunk": 199
        },
        {
-        "name": "NestClock",
+        "name": "NestCarrots",
         "className": "ModuleScript",
         "chunk": 200
        },
        {
-        "name": "NestCosy",
+        "name": "NestClock",
         "className": "ModuleScript",
         "chunk": 201
        },
        {
-        "name": "NestDecor",
+        "name": "NestCosy",
         "className": "ModuleScript",
         "chunk": 202
        },
        {
-        "name": "NestDoor",
+        "name": "NestDecor",
         "className": "ModuleScript",
         "chunk": 203
        },
        {
-        "name": "NestDucks",
+        "name": "NestDoor",
         "className": "ModuleScript",
         "chunk": 204
        },
        {
-        "name": "NestExtras",
+        "name": "NestDucks",
         "className": "ModuleScript",
         "chunk": 205
        },
        {
-        "name": "NestFish",
+        "name": "NestExtras",
         "className": "ModuleScript",
         "chunk": 206
        },
        {
-        "name": "NestFurniture",
+        "name": "NestFish",
         "className": "ModuleScript",
         "chunk": 207
        },
        {
-        "name": "NestMoat",
+        "name": "NestFurniture",
         "className": "ModuleScript",
         "chunk": 208
        },
        {
-        "name": "NestNights",
+        "name": "NestMoat",
         "className": "ModuleScript",
         "chunk": 209
        },
        {
-        "name": "NestNotice",
+        "name": "NestNights",
         "className": "ModuleScript",
         "chunk": 210
        },
        {
-        "name": "NestPetDoor",
+        "name": "NestNotice",
         "className": "ModuleScript",
         "chunk": 211
        },
        {
-        "name": "NestPizza",
+        "name": "NestPetDoor",
         "className": "ModuleScript",
         "chunk": 212
        },
        {
-        "name": "NestPlay",
+        "name": "NestPizza",
         "className": "ModuleScript",
         "chunk": 213
        },
        {
-        "name": "NestStories",
+        "name": "NestPlay",
         "className": "ModuleScript",
         "chunk": 214
        },
        {
-        "name": "NestThemes",
+        "name": "NestStories",
         "className": "ModuleScript",
         "chunk": 215
        },
        {
-        "name": "NestTunnel",
+        "name": "NestThemes",
         "className": "ModuleScript",
         "chunk": 216
        },
        {
-        "name": "NestUnlocks",
+        "name": "NestTunnel",
         "className": "ModuleScript",
         "chunk": 217
        },
        {
-        "name": "NestVeggies",
+        "name": "NestUnlocks",
         "className": "ModuleScript",
         "chunk": 218
        },
        {
-        "name": "NestWest",
+        "name": "NestVeggies",
         "className": "ModuleScript",
         "chunk": 219
        },
        {
-        "name": "NestYard",
+        "name": "NestWest",
         "className": "ModuleScript",
         "chunk": 220
        },
        {
-        "name": "NestYardToys",
+        "name": "NestYard",
         "className": "ModuleScript",
         "chunk": 221
        },
        {
-        "name": "NewsOffice",
+        "name": "NestYardToys",
         "className": "ModuleScript",
         "chunk": 222
        },
        {
-        "name": "NewsPages",
+        "name": "NewsOffice",
         "className": "ModuleScript",
         "chunk": 223
        },
        {
-        "name": "NightVisitors",
+        "name": "NewsPages",
         "className": "ModuleScript",
         "chunk": 224
        },
        {
-        "name": "Obstacles",
+        "name": "NightVisitors",
         "className": "ModuleScript",
         "chunk": 225
        },
        {
-        "name": "OlympicCurling",
+        "name": "Obstacles",
         "className": "ModuleScript",
         "chunk": 226
        },
        {
-        "name": "OlympicHurdles",
+        "name": "OlympicCurling",
         "className": "ModuleScript",
         "chunk": 227
        },
        {
-        "name": "OlympicJavelin",
+        "name": "OlympicHurdles",
         "className": "ModuleScript",
         "chunk": 228
        },
        {
-        "name": "OlympicOstrich",
+        "name": "OlympicJavelin",
         "className": "ModuleScript",
         "chunk": 229
        },
        {
-        "name": "OlympicPoleVault",
+        "name": "OlympicOstrich",
         "className": "ModuleScript",
         "chunk": 230
        },
        {
-        "name": "OlympicSwimming",
+        "name": "OlympicPoleVault",
         "className": "ModuleScript",
         "chunk": 231
        },
        {
-        "name": "OlympicTug",
+        "name": "OlympicSwimming",
         "className": "ModuleScript",
         "chunk": 232
        },
        {
-        "name": "Paintball",
+        "name": "OlympicTug",
         "className": "ModuleScript",
         "chunk": 233
        },
        {
-        "name": "PaperBird",
+        "name": "Paintball",
         "className": "ModuleScript",
         "chunk": 234
        },
        {
-        "name": "Pegasus",
+        "name": "PaperBird",
         "className": "ModuleScript",
         "chunk": 235
        },
        {
-        "name": "PhotoBooth",
+        "name": "Pegasus",
         "className": "ModuleScript",
         "chunk": 236
        },
        {
-        "name": "PieContest",
+        "name": "PhotoBooth",
         "className": "ModuleScript",
         "chunk": 237
        },
        {
-        "name": "PieMystery",
+        "name": "PieContest",
         "className": "ModuleScript",
         "chunk": 238
        },
        {
-        "name": "PigeonRoute",
+        "name": "PieMystery",
         "className": "ModuleScript",
         "chunk": 239
        },
        {
-        "name": "PilotJob",
+        "name": "PigeonRoute",
         "className": "ModuleScript",
         "chunk": 240
        },
        {
-        "name": "PizzaShop",
+        "name": "PilotJob",
         "className": "ModuleScript",
         "chunk": 241
        },
        {
-        "name": "PlaceOfTheDay",
+        "name": "PizzaShop",
         "className": "ModuleScript",
         "chunk": 242
        },
        {
-        "name": "Playground",
+        "name": "PlaceOfTheDay",
         "className": "ModuleScript",
         "chunk": 243
        },
        {
-        "name": "PoliceJob",
+        "name": "Playground",
         "className": "ModuleScript",
         "chunk": 244
        },
        {
-        "name": "PostJob",
+        "name": "PoliceJob",
         "className": "ModuleScript",
         "chunk": 245
        },
        {
-        "name": "Poster",
+        "name": "PostJob",
         "className": "ModuleScript",
         "chunk": 246
        },
        {
-        "name": "Progression",
+        "name": "Poster",
         "className": "ModuleScript",
         "chunk": 247
        },
        {
-        "name": "PterodactylEgg",
+        "name": "Progression",
         "className": "ModuleScript",
         "chunk": 248
        },
        {
-        "name": "Quests",
+        "name": "PterodactylEgg",
         "className": "ModuleScript",
         "chunk": 249
        },
        {
-        "name": "RestaurantJob",
+        "name": "Quests",
         "className": "ModuleScript",
         "chunk": 250
        },
        {
-        "name": "RingFight",
+        "name": "RestaurantJob",
         "className": "ModuleScript",
         "chunk": 251
        },
        {
-        "name": "RocketJob",
+        "name": "RingFight",
         "className": "ModuleScript",
         "chunk": 252
        },
        {
-        "name": "RooftopRun",
+        "name": "RocketJob",
         "className": "ModuleScript",
         "chunk": 253
        },
        {
-        "name": "Rooms",
+        "name": "RooftopRun",
         "className": "ModuleScript",
         "chunk": 254
        },
        {
-        "name": "Save",
+        "name": "Rooms",
         "className": "ModuleScript",
         "chunk": 255
        },
        {
-        "name": "SecretTitles",
+        "name": "Save",
         "className": "ModuleScript",
         "chunk": 256
        },
        {
-        "name": "ShopJob",
+        "name": "SecretTitles",
         "className": "ModuleScript",
         "chunk": 257
        },
        {
-        "name": "SidekickSuit",
+        "name": "ShopJob",
         "className": "ModuleScript",
         "chunk": 258
        },
        {
-        "name": "SkatingHockey",
+        "name": "SidekickSuit",
         "className": "ModuleScript",
         "chunk": 259
        },
        {
-        "name": "SkatingRink",
+        "name": "SkatingHockey",
         "className": "ModuleScript",
         "chunk": 260
        },
        {
-        "name": "Skydive",
+        "name": "SkatingRink",
         "className": "ModuleScript",
         "chunk": 261
        },
        {
-        "name": "SledHill",
+        "name": "Skydive",
         "className": "ModuleScript",
         "chunk": 262
        },
        {
-        "name": "SlimePet",
+        "name": "SledHill",
         "className": "ModuleScript",
         "chunk": 263
        },
        {
-        "name": "SlotCars",
+        "name": "SlimePet",
         "className": "ModuleScript",
         "chunk": 264
        },
        {
-        "name": "SnowballField",
+        "name": "SlotCars",
         "className": "ModuleScript",
         "chunk": 265
        },
        {
-        "name": "SpeedLevels",
+        "name": "SnowballField",
         "className": "ModuleScript",
         "chunk": 266
        },
        {
-        "name": "SpeedWorld",
+        "name": "SpeedLevels",
         "className": "ModuleScript",
         "chunk": 267
        },
        {
-        "name": "SportsPark",
+        "name": "SpeedWorld",
         "className": "ModuleScript",
         "chunk": 268
        },
        {
-        "name": "StatuePose",
+        "name": "SportsPark",
         "className": "ModuleScript",
         "chunk": 269
        },
        {
-        "name": "Stickers",
+        "name": "StatuePose",
         "className": "ModuleScript",
         "chunk": 270
        },
        {
-        "name": "SuggestionBox",
+        "name": "Stickers",
         "className": "ModuleScript",
         "chunk": 271
        },
        {
-        "name": "SuperCity",
+        "name": "SuggestionBox",
         "className": "ModuleScript",
         "chunk": 272
        },
        {
-        "name": "SuperCity2",
+        "name": "SuperCity",
         "className": "ModuleScript",
         "chunk": 273
        },
        {
-        "name": "SuperCityDisguise",
+        "name": "SuperCity2",
         "className": "ModuleScript",
         "chunk": 274
        },
        {
-        "name": "SuperDressUp",
+        "name": "SuperCityDisguise",
         "className": "ModuleScript",
         "chunk": 275
        },
        {
-        "name": "TaxiTown",
+        "name": "SuperDressUp",
         "className": "ModuleScript",
         "chunk": 276
        },
        {
-        "name": "TeacherJob",
+        "name": "TaxiTown",
         "className": "ModuleScript",
         "chunk": 277
        },
        {
-        "name": "TheaterShows",
+        "name": "TeacherJob",
         "className": "ModuleScript",
         "chunk": 278
        },
        {
-        "name": "Tickets",
+        "name": "TheaterShows",
         "className": "ModuleScript",
         "chunk": 279
        },
        {
-        "name": "TimeEgg",
+        "name": "Tickets",
         "className": "ModuleScript",
         "chunk": 280
        },
        {
-        "name": "TinyAndTalk",
+        "name": "TimeEgg",
         "className": "ModuleScript",
         "chunk": 281
        },
        {
-        "name": "Titles",
+        "name": "TinyAndTalk",
         "className": "ModuleScript",
         "chunk": 282
        },
        {
-        "name": "Tornado",
+        "name": "Titles",
         "className": "ModuleScript",
         "chunk": 283
        },
        {
-        "name": "Trails",
+        "name": "Tornado",
         "className": "ModuleScript",
         "chunk": 284
        },
        {
-        "name": "TrainStation",
+        "name": "Trails",
         "className": "ModuleScript",
         "chunk": 285
        },
        {
-        "name": "TrampolineJudges",
+        "name": "TrainStation",
         "className": "ModuleScript",
         "chunk": 286
        },
        {
-        "name": "TrampolinePark",
+        "name": "TrampolineJudges",
         "className": "ModuleScript",
         "chunk": 287
        },
        {
-        "name": "Travel",
+        "name": "TrampolinePark",
         "className": "ModuleScript",
         "chunk": 288
        },
        {
-        "name": "Treadmills",
+        "name": "Travel",
         "className": "ModuleScript",
         "chunk": 289
        },
        {
-        "name": "TreehouseComputer",
+        "name": "Treadmills",
         "className": "ModuleScript",
         "chunk": 290
        },
        {
-        "name": "TreehouseMore",
+        "name": "TreehouseComputer",
         "className": "ModuleScript",
         "chunk": 291
        },
        {
-        "name": "TreehousePoster",
+        "name": "TreehouseMore",
         "className": "ModuleScript",
         "chunk": 292
        },
        {
-        "name": "UpsideDown",
+        "name": "TreehousePoster",
         "className": "ModuleScript",
         "chunk": 293
        },
        {
-        "name": "VetJob",
+        "name": "UpsideDown",
         "className": "ModuleScript",
         "chunk": 294
        },
        {
-        "name": "VikingRace",
+        "name": "VetJob",
         "className": "ModuleScript",
         "chunk": 295
        },
        {
-        "name": "VillainJail",
+        "name": "VikingRace",
         "className": "ModuleScript",
         "chunk": 296
        },
        {
-        "name": "WalkieTalkie",
+        "name": "VillainJail",
         "className": "ModuleScript",
         "chunk": 297
        },
        {
-        "name": "WaterPark",
+        "name": "WalkieTalkie",
         "className": "ModuleScript",
         "chunk": 298
        },
        {
-        "name": "Waves",
+        "name": "WaterPark",
         "className": "ModuleScript",
         "chunk": 299
        },
        {
-        "name": "Weather",
+        "name": "Waves",
         "className": "ModuleScript",
         "chunk": 300
        },
        {
-        "name": "WeatherBalloon",
+        "name": "Weather",
         "className": "ModuleScript",
         "chunk": 301
        },
        {
-        "name": "WeeklyVote",
+        "name": "WeatherBalloon",
         "className": "ModuleScript",
         "chunk": 302
        },
        {
-        "name": "WelcomeMat",
+        "name": "WeeklyVote",
         "className": "ModuleScript",
         "chunk": 303
        },
        {
-        "name": "WhaleWatch",
+        "name": "WelcomeMat",
         "className": "ModuleScript",
         "chunk": 304
        },
        {
-        "name": "WildWestAge",
+        "name": "WhaleWatch",
         "className": "ModuleScript",
         "chunk": 305
        },
        {
-        "name": "WindowJob",
+        "name": "WildWestAge",
         "className": "ModuleScript",
         "chunk": 306
        },
        {
-        "name": "ZooJob",
+        "name": "WindowJob",
         "className": "ModuleScript",
         "chunk": 307
+       },
+       {
+        "name": "ZooJob",
+        "className": "ModuleScript",
+        "chunk": 308
        }
       ]
      }
@@ -4922,822 +4934,822 @@
          {
           "name": "AdventuresClient",
           "className": "ModuleScript",
-          "chunk": 308
+          "chunk": 309
          },
          {
           "name": "Ambience",
           "className": "ModuleScript",
-          "chunk": 309
+          "chunk": 310
          },
          {
           "name": "Arcade",
           "className": "ModuleScript",
-          "chunk": 310
+          "chunk": 311
          },
          {
           "name": "ArcadeCabinetsClient",
           "className": "ModuleScript",
-          "chunk": 311
+          "chunk": 312
          },
          {
           "name": "ArcadeDanceMatClient",
           "className": "ModuleScript",
-          "chunk": 312
+          "chunk": 313
          },
          {
           "name": "ArcadeHallClient",
           "className": "ModuleScript",
-          "chunk": 313
+          "chunk": 314
          },
          {
           "name": "ArcadeMore",
           "className": "ModuleScript",
-          "chunk": 314
+          "chunk": 315
          },
          {
           "name": "ArcadeScreensClient",
           "className": "ModuleScript",
-          "chunk": 315
+          "chunk": 316
          },
          {
           "name": "BabyPartyClient",
           "className": "ModuleScript",
-          "chunk": 316
+          "chunk": 317
          },
          {
           "name": "BabyScreen",
           "className": "ModuleScript",
-          "chunk": 317
+          "chunk": 318
          },
          {
           "name": "BackpackClient",
           "className": "ModuleScript",
-          "chunk": 318
+          "chunk": 319
          },
          {
           "name": "BattleClient",
           "className": "ModuleScript",
-          "chunk": 319
+          "chunk": 320
          },
          {
           "name": "BattleRoyaleAmmo",
           "className": "ModuleScript",
-          "chunk": 320
+          "chunk": 321
          },
          {
           "name": "BattleRoyaleBuild",
           "className": "ModuleScript",
-          "chunk": 321
+          "chunk": 322
          },
          {
           "name": "BattleRoyaleClient",
           "className": "ModuleScript",
-          "chunk": 322
+          "chunk": 323
          },
          {
           "name": "BattleRoyaleHud",
           "className": "ModuleScript",
-          "chunk": 323
+          "chunk": 324
          },
          {
           "name": "BattleRoyaleLobby",
           "className": "ModuleScript",
-          "chunk": 324
+          "chunk": 325
          },
          {
           "name": "BingoClient",
           "className": "ModuleScript",
-          "chunk": 325
+          "chunk": 326
          },
          {
           "name": "BirbieBattleClient",
           "className": "ModuleScript",
-          "chunk": 326
+          "chunk": 327
          },
          {
           "name": "BirbieBoxClient",
           "className": "ModuleScript",
-          "chunk": 327
+          "chunk": 328
          },
          {
           "name": "BirbieClient",
           "className": "ModuleScript",
-          "chunk": 328
+          "chunk": 329
          },
          {
           "name": "BirbieFunClient",
           "className": "ModuleScript",
-          "chunk": 329
+          "chunk": 330
          },
          {
           "name": "BirdCalendarClient",
           "className": "ModuleScript",
-          "chunk": 330
+          "chunk": 331
          },
          {
           "name": "BirdJobsClient",
           "className": "ModuleScript",
-          "chunk": 331
+          "chunk": 332
          },
          {
           "name": "BirdMediaClient",
           "className": "ModuleScript",
-          "chunk": 332
+          "chunk": 333
          },
          {
           "name": "BonusClient",
           "className": "ModuleScript",
-          "chunk": 333
+          "chunk": 334
          },
          {
           "name": "BonusPickClient",
           "className": "ModuleScript",
-          "chunk": 334
+          "chunk": 335
          },
          {
           "name": "BossClient",
           "className": "ModuleScript",
-          "chunk": 335
+          "chunk": 336
          },
          {
           "name": "BoxFortClient",
           "className": "ModuleScript",
-          "chunk": 336
+          "chunk": 337
          },
          {
           "name": "CampingClient",
           "className": "ModuleScript",
-          "chunk": 337
+          "chunk": 338
          },
          {
           "name": "CartoonClient",
           "className": "ModuleScript",
-          "chunk": 338
+          "chunk": 339
          },
          {
           "name": "ChutesClient",
           "className": "ModuleScript",
-          "chunk": 339
+          "chunk": 340
          },
          {
           "name": "Cinema3DClient",
           "className": "ModuleScript",
-          "chunk": 340
+          "chunk": 341
          },
          {
           "name": "ClimbingWallClient",
           "className": "ModuleScript",
-          "chunk": 341
+          "chunk": 342
          },
          {
           "name": "ClubhouseClient",
           "className": "ModuleScript",
-          "chunk": 342
+          "chunk": 343
          },
          {
           "name": "CoasterRide",
           "className": "ModuleScript",
-          "chunk": 343
+          "chunk": 344
          },
          {
           "name": "ColosseumClient",
           "className": "ModuleScript",
-          "chunk": 344
+          "chunk": 345
          },
          {
           "name": "ComicCardsClient",
           "className": "ModuleScript",
-          "chunk": 345
+          "chunk": 346
          },
          {
           "name": "CompanionLifeClient",
           "className": "ModuleScript",
-          "chunk": 346
+          "chunk": 347
          },
          {
           "name": "CompanionSongsClient",
           "className": "ModuleScript",
-          "chunk": 347
+          "chunk": 348
          },
          {
           "name": "CompanionTricksClient",
           "className": "ModuleScript",
-          "chunk": 348
+          "chunk": 349
          },
          {
           "name": "CompanionTripsClient",
           "className": "ModuleScript",
-          "chunk": 349
+          "chunk": 350
          },
          {
           "name": "CompanionVariantsClient",
           "className": "ModuleScript",
-          "chunk": 350
+          "chunk": 351
          },
          {
           "name": "CompanionYogaClient",
           "className": "ModuleScript",
-          "chunk": 351
+          "chunk": 352
          },
          {
           "name": "CustomWearClient",
           "className": "ModuleScript",
-          "chunk": 352
+          "chunk": 353
          },
          {
           "name": "DailyClient",
           "className": "ModuleScript",
-          "chunk": 353
+          "chunk": 354
          },
          {
           "name": "DanceClient",
           "className": "ModuleScript",
-          "chunk": 354
+          "chunk": 355
          },
          {
           "name": "DanceOffClient",
           "className": "ModuleScript",
-          "chunk": 355
+          "chunk": 356
          },
          {
           "name": "DefenseClient",
           "className": "ModuleScript",
-          "chunk": 356
+          "chunk": 357
          },
          {
           "name": "DefenseExtras",
           "className": "ModuleScript",
-          "chunk": 357
+          "chunk": 358
          },
          {
           "name": "DinoAge2Client",
           "className": "ModuleScript",
-          "chunk": 358
+          "chunk": 359
          },
          {
           "name": "DodoIslandClient",
           "className": "ModuleScript",
-          "chunk": 359
+          "chunk": 360
          },
          {
           "name": "DogChaseClient",
           "className": "ModuleScript",
-          "chunk": 360
+          "chunk": 361
          },
          {
           "name": "DragonStudio",
           "className": "ModuleScript",
-          "chunk": 361
+          "chunk": 362
          },
          {
           "name": "DramaClient",
           "className": "ModuleScript",
-          "chunk": 362
+          "chunk": 363
          },
          {
           "name": "EgyptAgeClient",
           "className": "ModuleScript",
-          "chunk": 363
+          "chunk": 364
          },
          {
           "name": "EmblemClient",
           "className": "ModuleScript",
-          "chunk": 364
+          "chunk": 365
          },
          {
           "name": "EmoteWheelClient",
           "className": "ModuleScript",
-          "chunk": 365
+          "chunk": 366
          },
          {
           "name": "Extras",
           "className": "ModuleScript",
-          "chunk": 366
+          "chunk": 367
          },
          {
           "name": "FavNestsClient",
           "className": "ModuleScript",
-          "chunk": 367
+          "chunk": 368
          },
          {
           "name": "FilmCartoonClient",
           "className": "ModuleScript",
-          "chunk": 368
+          "chunk": 369
          },
          {
           "name": "FireworksClient",
           "className": "ModuleScript",
-          "chunk": 369
+          "chunk": 370
          },
          {
           "name": "Flight",
           "className": "ModuleScript",
-          "chunk": 370
+          "chunk": 371
          },
          {
           "name": "FortuneClient",
           "className": "ModuleScript",
-          "chunk": 371
+          "chunk": 372
          },
          {
           "name": "FurnitureClient",
           "className": "ModuleScript",
-          "chunk": 372
+          "chunk": 373
          },
          {
           "name": "GameBeatenClient",
           "className": "ModuleScript",
-          "chunk": 373
+          "chunk": 374
          },
          {
           "name": "GameShowClient",
           "className": "ModuleScript",
-          "chunk": 374
+          "chunk": 375
          },
          {
           "name": "Games3DClient",
           "className": "ModuleScript",
-          "chunk": 375
+          "chunk": 376
          },
          {
           "name": "GamesDartsClient",
           "className": "ModuleScript",
-          "chunk": 376
+          "chunk": 377
          },
          {
           "name": "GiantPterodactylClient",
           "className": "ModuleScript",
-          "chunk": 377
+          "chunk": 378
          },
          {
           "name": "GoldenEggClient",
           "className": "ModuleScript",
-          "chunk": 378
+          "chunk": 379
          },
          {
           "name": "GolfEditorClient",
           "className": "ModuleScript",
-          "chunk": 379
+          "chunk": 380
          },
          {
           "name": "GuideClient",
           "className": "ModuleScript",
-          "chunk": 380
+          "chunk": 381
          },
          {
           "name": "HandshakeClient",
           "className": "ModuleScript",
-          "chunk": 381
+          "chunk": 382
          },
          {
           "name": "HeroDesignClient",
           "className": "ModuleScript",
-          "chunk": 382
+          "chunk": 383
          },
          {
           "name": "HotSauceClient",
           "className": "ModuleScript",
-          "chunk": 383
+          "chunk": 384
          },
          {
           "name": "Hud",
           "className": "ModuleScript",
-          "chunk": 384
+          "chunk": 385
          },
          {
           "name": "HudLayout",
           "className": "ModuleScript",
-          "chunk": 385
+          "chunk": 386
          },
          {
           "name": "IceAge2Client",
           "className": "ModuleScript",
-          "chunk": 386
+          "chunk": 387
          },
          {
           "name": "IceAgeClient",
           "className": "ModuleScript",
-          "chunk": 387
+          "chunk": 388
          },
          {
           "name": "KartGarageClient",
           "className": "ModuleScript",
-          "chunk": 388
+          "chunk": 389
          },
          {
           "name": "KiteClient",
           "className": "ModuleScript",
-          "chunk": 389
+          "chunk": 390
          },
          {
           "name": "KnightsAge2Client",
           "className": "ModuleScript",
-          "chunk": 390
+          "chunk": 391
          },
          {
           "name": "KnightsAgeClient",
           "className": "ModuleScript",
-          "chunk": 391
+          "chunk": 392
          },
          {
           "name": "KnightsTrainingClient",
           "className": "ModuleScript",
-          "chunk": 392
+          "chunk": 393
          },
          {
           "name": "LagCheckClient",
           "className": "ModuleScript",
-          "chunk": 393
+          "chunk": 394
          },
          {
           "name": "LaserTagClient",
           "className": "ModuleScript",
-          "chunk": 394
+          "chunk": 395
          },
          {
           "name": "LibraryClient",
           "className": "ModuleScript",
-          "chunk": 395
+          "chunk": 396
          },
          {
           "name": "LightUp",
           "className": "ModuleScript",
-          "chunk": 396
+          "chunk": 397
          },
          {
           "name": "LikesTestClient",
           "className": "ModuleScript",
-          "chunk": 397
+          "chunk": 398
          },
          {
           "name": "LooksClient",
           "className": "ModuleScript",
-          "chunk": 398
+          "chunk": 399
          },
          {
           "name": "LostPetsClient",
           "className": "ModuleScript",
-          "chunk": 399
+          "chunk": 400
          },
          {
           "name": "Main",
           "className": "LocalScript",
-          "chunk": 400
+          "chunk": 401
          },
          {
           "name": "MovieNightClient",
           "className": "ModuleScript",
-          "chunk": 401
+          "chunk": 402
          },
          {
           "name": "MovieStationClient",
           "className": "ModuleScript",
-          "chunk": 402
+          "chunk": 403
          },
          {
           "name": "MuseumBirdsClient",
           "className": "ModuleScript",
-          "chunk": 403
+          "chunk": 404
          },
          {
           "name": "MuseumTourClient",
           "className": "ModuleScript",
-          "chunk": 404
+          "chunk": 405
          },
          {
           "name": "Music",
           "className": "ModuleScript",
-          "chunk": 405
+          "chunk": 406
          },
          {
           "name": "NestCartoon",
           "className": "ModuleScript",
-          "chunk": 406
+          "chunk": 407
          },
          {
           "name": "NestClockClient",
           "className": "ModuleScript",
-          "chunk": 407
+          "chunk": 408
          },
          {
           "name": "NestFlagClient",
           "className": "ModuleScript",
-          "chunk": 408
+          "chunk": 409
          },
          {
           "name": "NestGolf",
           "className": "ModuleScript",
-          "chunk": 409
+          "chunk": 410
          },
          {
           "name": "NestMailboxClient",
           "className": "ModuleScript",
-          "chunk": 410
+          "chunk": 411
          },
          {
           "name": "NestNightsClient",
           "className": "ModuleScript",
-          "chunk": 411
+          "chunk": 412
          },
          {
           "name": "NestToys",
           "className": "ModuleScript",
-          "chunk": 412
+          "chunk": 413
          },
          {
           "name": "NestTunnelClient",
           "className": "ModuleScript",
-          "chunk": 413
+          "chunk": 414
          },
          {
           "name": "NestYardClient",
           "className": "ModuleScript",
-          "chunk": 414
+          "chunk": 415
          },
          {
           "name": "NewsClient",
           "className": "ModuleScript",
-          "chunk": 415
+          "chunk": 416
          },
          {
           "name": "NightOwls",
           "className": "ModuleScript",
-          "chunk": 416
+          "chunk": 417
          },
          {
           "name": "OlympicsClient",
           "className": "ModuleScript",
-          "chunk": 417
+          "chunk": 418
          },
          {
           "name": "Pads",
           "className": "ModuleScript",
-          "chunk": 418
+          "chunk": 419
          },
          {
           "name": "ParkRidesClient",
           "className": "ModuleScript",
-          "chunk": 419
+          "chunk": 420
          },
          {
           "name": "PegasusClient",
           "className": "ModuleScript",
-          "chunk": 420
+          "chunk": 421
          },
          {
           "name": "PetStickers",
           "className": "ModuleScript",
-          "chunk": 421
+          "chunk": 422
          },
          {
           "name": "PhotoBoothClient",
           "className": "ModuleScript",
-          "chunk": 422
+          "chunk": 423
          },
          {
           "name": "PhotoMode",
           "className": "ModuleScript",
-          "chunk": 423
+          "chunk": 424
          },
          {
           "name": "PieMysteryClient",
           "className": "ModuleScript",
-          "chunk": 424
+          "chunk": 425
          },
          {
           "name": "Pies",
           "className": "ModuleScript",
-          "chunk": 425
+          "chunk": 426
          },
          {
           "name": "PlaceOfTheDayClient",
           "className": "ModuleScript",
-          "chunk": 426
+          "chunk": 427
          },
          {
           "name": "PosterClient",
           "className": "ModuleScript",
-          "chunk": 427
+          "chunk": 428
          },
          {
           "name": "Quack",
           "className": "ModuleScript",
-          "chunk": 428
+          "chunk": 429
          },
          {
           "name": "RidesClient",
           "className": "ModuleScript",
-          "chunk": 429
+          "chunk": 430
          },
          {
           "name": "RingFightClient",
           "className": "ModuleScript",
-          "chunk": 430
+          "chunk": 431
          },
          {
           "name": "RoomsClient",
           "className": "ModuleScript",
-          "chunk": 431
+          "chunk": 432
          },
          {
           "name": "Sandwich",
           "className": "ModuleScript",
-          "chunk": 432
+          "chunk": 433
          },
          {
           "name": "SecretTitlesClient",
           "className": "ModuleScript",
-          "chunk": 433
+          "chunk": 434
          },
          {
           "name": "Shop",
           "className": "ModuleScript",
-          "chunk": 434
+          "chunk": 435
          },
          {
           "name": "SidekickSuitClient",
           "className": "ModuleScript",
-          "chunk": 435
+          "chunk": 436
          },
          {
           "name": "SkatingHockeyClient",
           "className": "ModuleScript",
-          "chunk": 436
+          "chunk": 437
          },
          {
           "name": "SkatingRinkClient",
           "className": "ModuleScript",
-          "chunk": 437
+          "chunk": 438
          },
          {
           "name": "SkyShow",
           "className": "ModuleScript",
-          "chunk": 438
+          "chunk": 439
          },
          {
           "name": "SkydiveClient",
           "className": "ModuleScript",
-          "chunk": 439
+          "chunk": 440
          },
          {
           "name": "SledHillClient",
           "className": "ModuleScript",
-          "chunk": 440
+          "chunk": 441
          },
          {
           "name": "SleepoverClient",
           "className": "ModuleScript",
-          "chunk": 441
+          "chunk": 442
          },
          {
           "name": "SoundCheckClient",
           "className": "ModuleScript",
-          "chunk": 442
+          "chunk": 443
          },
          {
           "name": "SpawnFacing",
           "className": "ModuleScript",
-          "chunk": 443
+          "chunk": 444
          },
          {
           "name": "SpeedMoversClient",
           "className": "ModuleScript",
-          "chunk": 444
+          "chunk": 445
          },
          {
           "name": "SpeedWorldClient",
           "className": "ModuleScript",
-          "chunk": 445
+          "chunk": 446
          },
          {
           "name": "SportsClient",
           "className": "ModuleScript",
-          "chunk": 446
+          "chunk": 447
          },
          {
           "name": "StatuePoseClient",
           "className": "ModuleScript",
-          "chunk": 447
+          "chunk": 448
          },
          {
           "name": "SuggestionBoxClient",
           "className": "ModuleScript",
-          "chunk": 448
+          "chunk": 449
          },
          {
           "name": "SuperCity2Client",
           "className": "ModuleScript",
-          "chunk": 449
+          "chunk": 450
          },
          {
           "name": "SuperCityClient",
           "className": "ModuleScript",
-          "chunk": 450
+          "chunk": 451
          },
          {
           "name": "SuperHeroEmotes",
           "className": "ModuleScript",
-          "chunk": 451
+          "chunk": 452
          },
          {
           "name": "SurfClient",
           "className": "ModuleScript",
-          "chunk": 452
+          "chunk": 453
          },
          {
           "name": "TableGames",
           "className": "ModuleScript",
-          "chunk": 453
+          "chunk": 454
          },
          {
           "name": "Telescope",
           "className": "ModuleScript",
-          "chunk": 454
+          "chunk": 455
          },
          {
           "name": "TheaterClient",
           "className": "ModuleScript",
-          "chunk": 455
+          "chunk": 456
          },
          {
           "name": "TimeCrownClient",
           "className": "ModuleScript",
-          "chunk": 456
+          "chunk": 457
          },
          {
           "name": "TimeEggClient",
           "className": "ModuleScript",
-          "chunk": 457
+          "chunk": 458
          },
          {
           "name": "TimeOfDay",
           "className": "ModuleScript",
-          "chunk": 458
+          "chunk": 459
          },
          {
           "name": "TitleStyleClient",
           "className": "ModuleScript",
-          "chunk": 459
+          "chunk": 460
          },
          {
           "name": "TitlesClient",
           "className": "ModuleScript",
-          "chunk": 460
+          "chunk": 461
          },
          {
           "name": "TornadoClient",
           "className": "ModuleScript",
-          "chunk": 461
+          "chunk": 462
          },
          {
           "name": "TrampolineJudgesClient",
           "className": "ModuleScript",
-          "chunk": 462
+          "chunk": 463
          },
          {
           "name": "TrampolineParkClient",
           "className": "ModuleScript",
-          "chunk": 463
+          "chunk": 464
          },
          {
           "name": "TreadmillsClient",
           "className": "ModuleScript",
-          "chunk": 464
+          "chunk": 465
          },
          {
           "name": "TreehouseRainClient",
           "className": "ModuleScript",
-          "chunk": 465
+          "chunk": 466
          },
          {
           "name": "VikingRaceClient",
           "className": "ModuleScript",
-          "chunk": 466
+          "chunk": 467
          },
          {
           "name": "VillainJailClient",
           "className": "ModuleScript",
-          "chunk": 467
+          "chunk": 468
          },
          {
           "name": "WalkieClient",
           "className": "ModuleScript",
-          "chunk": 468
+          "chunk": 469
          },
          {
           "name": "WeatherBalloonClient",
           "className": "ModuleScript",
-          "chunk": 469
+          "chunk": 470
          },
          {
           "name": "WeatherClient",
           "className": "ModuleScript",
-          "chunk": 470
+          "chunk": 471
          },
          {
           "name": "ZiplineRide",
           "className": "ModuleScript",
-          "chunk": 471
+          "chunk": 472
          }
         ]
        }
